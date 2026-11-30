@@ -147,7 +147,7 @@
 ＪＡ広島病院前駅 [ジェーエーひろしまびょういんまええき] /(st) JA Hiroshimabyōinmae Station/
 ＪＥＴＲＯ [ジェトロ] /(o) Japanese External Trade Organization/JETRO/
 ＪＩＣＡ [ジャイカ] /(o) Japan International Cooperation Agency (JICA)/
-ＪＭｎｅｄｉｃｔ [ジェイエムエヌイーディクト] /(wk) Japanese-Multilingual Named Entity Dictionary Project - Creation Date: 2026-09-28/
+ＪＭｎｅｄｉｃｔ [ジェイエムエヌイーディクト] /(wk) Japanese-Multilingual Named Entity Dictionary Project - Creation Date: 2026-11-30/
 ＪＯＣ [ジェーオーシー] /(o) Japan Olympic Committee/
 ＪＰＮＩＣ [ジェイピーニック] /(o) JPNIC/Japan Network Information Center/
 ＪＲ桂駅 [ジェイアールかつらえき] /(st) JR Katsura Station/
@@ -163,6 +163,7 @@
 ＫＫＫ [ケーケーケー] /(o) Ku Klux Klan/KKK/
 ＫＬＭ [ケーエルエム] /(c) Royal Dutch Airlines (Koninklijke Luchtvaart Maatschappij)/KLM/
 ＫＯＰＦ [コップ] /(o) Federacio de Proletaj Kultur-Organizoj Japanaj (1931-1934)/Japanese Federation of Proletarian Culture Organizations/KOPF/
+Ｋｉｍｉ [キミ] /(pr) Kimi (family of large language models by Moonshot AI)/
 Ｋパン [ケイパン] /(pr) K-brot (potato and rye wartime bread in Germany during WWI)/
 ＬＡＲＡ [ララ] /(o) Licensed Agency for Relief of Asia (LARA)/
 ＬＥＣ東京リーガルマインド大学院大学 [れっくとうきょうリーガルマインドだいがくいんだいがく] /(o) Tokyo University of Career Development/
@@ -4198,6 +4199,7 @@
 ちかぜ /(f) Chikaze/
 ちかな /(f) Chikana/
 ちかの /(f) Chikano/
+ちかはく /(p) Tokyo Metro Museum (abbr)/
 ちかほ /(f) Chikaho/
 ちかよ /(f) Chikayo/
 ちかり /(f) Chikari/
@@ -9195,6 +9197,7 @@
 アエラス /(u) Aeras/
 アエリアカピトリナ /(p) Aelia Capitolina/
 アエリアヌス /(u) Aelianus/
+アエルダリ /(fic) Aeldari (humanoid species in Warhammer 40,000)/
 アエルヒタム /(p) Ayer Hitam/
 アエルヒタム海峡 [アエルヒタムかいきょう] /(p) Selat Airhitam (channel)/
 アエロジル /(pr) Aerosil/
@@ -9825,11 +9828,15 @@
 アゼチ /(p) Azechi/
 アゼチ岬 [アゼチみさき] /(p) Azechimisaki/
 アゼツ /(p) Azetsu/
+アゼベード /(s) Azevedo/
+アゼベド /(s) Azevedo/
 アゼリー /(u) Azeri/
 アゼルバイジャン /(p) Azerbaijan/
 アゼルバイジャンソビエト社会主義共和国 [アゼルバイジャンソビエトしゃかいしゅぎきょうわこく] /(p) (former) Azerbaijan Soviet Socialist Republic/Azerbaijan SSR/AzSSR/
 アゼルリドー /(p) Azay-le-Rideau (France)/
 アゼンムール /(p) Azemmour (Morocco)/
+アゼヴェード /(s) Azevedo/
+アゼヴェド /(s) Azevedo/
 アソール /(u) Athol/
 アソゲス /(p) Azogues (Ecuador)/
 アソサ /(p) Asosa/
@@ -14958,7 +14965,7 @@
 ウィラ山 [ウィラさん] /(p) Nevado de Huila/
 ウィリー /(u) Willey/
 ウィリーマイン /(u) Willemien/
-ウィリアム /(u) Wiliam/William/
+ウィリアム /(g,s) William/Wiliam/
 ウィリアム・シェークスピア /(h) William Shakespeare/
 ウィリアム・シェイクスピア /(h) William Shakespeare/
 ウィリアム・シャーマン /(h) William Sherman/
@@ -14985,7 +14992,7 @@
 ウィリアムジョーンズ /(h) William Jones/
 ウィリアムス /(u) Wiriamusu/
 ウィリアムスワードバロウズ /(h) William Seward Burroughs/
-ウィリアムスン /(s) Willamson/
+ウィリアムスン /(s) Williamson/
 ウィリアムズ /(u) Williams/
 ウィリアムズタウン /(p) Williamstown/
 ウィリアムズバーグ /(p) Williamsburg/
@@ -15014,7 +15021,7 @@
 ウィリアムモリスヒューズ /(h) William Morris Hughes/
 ウィリアムライオンズ /(h) William Lyons/
 ウィリアムレンキスト /(h) William Hubbs Rehnquist/
-ウィリアムローズ /(h) Willilam Lawes/
+ウィリアムローズ /(h) William Lawes/
 ウィリザウ /(p) Willisau/
 ウィリス /(u) Willis/
 ウィリストン /(p) Williston/
@@ -15023,7 +15030,7 @@
 ウィリマンチク /(p) Willimantic/
 ウィリンガム /(u) Willingham/
 ウィリンドン /(u) Willingdon/
-ウィル /(m) Will/(p) Wil/
+ウィル /(m) Will/Wil/(p) Wil/
 ウィル・スミス /(h) Will Smith/
 ウィルカーソン /(s) Wilkerson/
 ウィルカニア /(p) Wilcannia/
@@ -25883,6 +25890,7 @@
 キエ子 [キエこ] /(f) Kieko/
 キオカク /(p) Keokuk/
 キオガ湖 [キオガこ] /(p) Kyoga Lake/
+キオクシア /(c) Kioxia (memory chip manufacturer)/
 キオス /(p) Chios/
 キオソーネ /(u) Chiossone/
 キオッジャ /(p) Chioggia (Italy)/
@@ -26255,11 +26263,10 @@
 キャサリーン /(f) Cathleen/Kathleen/
 キャサリン /(f) Katharine/Katherine/Katheryn/
 キャサリン・オブ・アラゴン /(h) Catherine of Aragon/
+キャサリン・ゼタジョーンズ /(h) Catherine Zeta-Jones/
 キャサリンオハラ /(h) Catharine O'Hara/
 キャサリンオブアラゴン /(h) Catherine of Aragon/
 キャサリングレアム /(h) Katherine Graham/
-キャサリンゼタ・ジョーンズ /(h) Catherine Zeta-Jones/
-キャサリンゼタジョーンズ /(h) Catherine Zeta-Jones/
 キャサリンヘップバーン /(h) Katharine Hepburn/
 キャサリンマコーミック /(h) Catherine McCormack/
 キャサリンマンスフィールド /(h) Katherine Mansfield/
@@ -26306,6 +26313,8 @@
 キャッチ /(u) Katch/
 キャッチ２２ [キャッチにじゅうに] /(wk) Catch-22 (film)/
 キャッチポール /(s) Catchpole/
+キャッチャー・イン・ザ・ライ /(wk) Catcher in the Rye (1951 novel by J. D. Salinger)/
+キャッチャーインザライ /(wk) Catcher in the Rye (1951 novel by J. D. Salinger)/
 キャッツ＆ドッグス [キャッツアンドドッグス] /(wk) Cats & Dogs (film)/
 キャッテル /(u) Cattell/
 キャット /(u) Catt/
@@ -26383,7 +26392,7 @@
 キャラン /(u) Karan/
 キャランウォルド /(u) Callanwolde/
 キャリー /(u) Carie/Carrie/Carry/
-キャリー・アンモス /(h) Carrie-Anne Moss/
+キャリーアン・モス /(h) Carrie-Anne Moss/
 キャリア /(u) Carrier/
 キャリアー /(u) Carrier/
 キャリオー /(u) Cariou/
@@ -30612,7 +30621,7 @@
 グラントアダムソン /(s) Grant-Adamson/
 グラントパーク /(p) Grant Park/
 グラントン /(u) Guranton/
-グランド /(u) Grand/Grantd/
+グランド /(u) Grand/Grant/
 グランドアイランド /(p) Grand Island/
 グランドキャニオン /(p) Grand Canyon/
 グランドケーマン島 [グランドケーマンとう] /(p) Grand Cayman (island)/
@@ -32174,6 +32183,7 @@
 ケンタッキー湖 [ケンタッキーこ] /(p) Kentucky Lake/
 ケンタニ /(p) Kentani/
 ケンタル /(u) Quental/
+ケンタロス /(cr,fic) Tauros (Pokémon)/
 ケンダル /(u) Kendal/
 ケンダルビル /(p) Kendallville/
 ケンチ /(p) Kety/
@@ -33976,6 +33986,7 @@
 コリアー /(s) Collier/
 コリアー湾 [コリアーわん] /(p) Collier Bay/
 コリアス /(u) Kollias/
+コリアタイムス /(pr) The Korea Times/
 コリエ /(f) Korie/
 コリエル /(u) Coryell/
 コリエレ・デラ・セラ /(pr) Corriere Della Sera (Italian newspaper)/
@@ -37168,7 +37179,7 @@
 サンタモニカ山地 [サンタモニカさんち] /(p) Santa Monica Mountains/
 サンタヤーナ /(s) Santayana/
 サンタヤナ /(s) Santayana/
-サンタルシア /(p) Santa Lucfa (Uruguay)/Santa Lucia (Philipines)/
+サンタルシア /(p) Santa Lucia (Uruguay)/Santa Lucia (Philipines)/
 サンタルシア山脈 [サンタルシアさんみゃく] /(p) Santa Lucia Range/
 サンタルシア川 [サンタルシアがわ] /(p) Rio Santa Lucia/Santa Luci'a/
 サンタルノー /(u) Saint-Arnaud/
@@ -37702,7 +37713,7 @@
 ザ・イエロー・モンキー /(group) The Yellow Monkey (rock band)/
 ザ・インタビュー /(wk) The Interview (2014 film)/
 ザ・カー /(wk) The Car (1977 film)/
-ザ・ソプラノズ哀愁のマフィア [ザソプラノズひげきのマフィア] /(wk) The Sopranos (TV series)/
+ザ・ソプラノズ哀愁のマフィア [ザソプラノズあいしゅうのマフィア] /(wk) The Sopranos (TV series)/
 ザ・ドリフターズ /(group) The Drifters/
 ザ・ビートルズ /(o) The Beatles/
 ザ・ビートルズ・グレイテスト・ストーリー /(wk) The Beatles As They Were (film)/
@@ -37899,7 +37910,7 @@
 ザスラフスカヤ /(u) Zaslavskaya/
 ザスロー /(u) Zaslow/
 ザセル /(wk) The Cell (film)/
-ザソプラノズ哀愁のマフィア [ザソプラノズひげきのマフィア] /(wk) The Sopranos (TV series)/
+ザソプラノズ哀愁のマフィア [ザソプラノズあいしゅうのマフィア] /(wk) The Sopranos (TV series)/
 ザソルジャー /(wk) The Soldier (film)/
 ザゾ /(u) Zazzo/
 ザゾフスキー /(s) Zazofsky/
@@ -38370,7 +38381,7 @@
 シアク川 [シアクがわ] /(p) Siak (river)/
 シアケー /(u) Csaky/
 シアターＸ [シアターカイ] /(h) Theater Kai/
-シアチェン氷河 [シアチェンひょうが] /(p) Siachen Glaciel (glacier)/
+シアチェン氷河 [シアチェンひょうが] /(p) Siachen Glacier (glacier)/
 シアチスタ /(p) Siatista/
 シアッシリ山 [シアッシリやま] /(p) Shiasshiriyama/
 シアティディス /(u) Siatidis/
@@ -42953,7 +42964,7 @@
 ジャン・アルプ /(h) Jean Arp/
 ジャン・カルヴァン /(h) John Calvin/
 ジャン・クリストフ /(h) Jean-Christophe/
-ジャン・ジャック /(h) Jean-Jackques/
+ジャン・ジャック /(m,s) Jean-Jacques/
 ジャン・ジャック・ルソー /(h) Jean-Jacques Rousseau/
 ジャン・フィリップ /(h) Jean-Philippe/
 ジャン・ポール /(h) Jean-Paul/
@@ -51774,7 +51785,7 @@
 チャータリス /(u) Charteris/
 チャーダ /(u) Chadha/
 チャーダーエフ /(u) Chaadaev/
-チャーチ /(u) Chruch/Church/
+チャーチ /(s) Church/
 チャーチストリート /(p) Church Street/
 チャーチストレットン /(p) Church Stretton/
 チャーチマン /(u) Churchman/
@@ -64342,6 +64353,7 @@
 バウンダリー湾 [バウンダリーわん] /(p) Boundary Bay/
 バウンダル /(p) Baundal/
 バウンティフル /(p) Bountiful/
+バウンティ号の反乱 [バウンティごうのはんらん] /(wk,ev) Mutiny on the Bounty/
 バウンティ諸島 [バウンティしょとう] /(p) Bounty (islands)/
 バウンドブルック /(p) Bound Brook/
 バエ /(p) Valle/
@@ -64602,6 +64614,7 @@
 バタイスク /(p) Bataysk (Russia)/
 バタイユ /(h) Georges Bataille/
 バタシー /(p) Battersea/
+バタネス州 [バタネスしゅう] /(p) Batanes (Philippines)/
 バタネン /(u) Vatanen/
 バタバノ /(p) Batabano/
 バタビア /(p) Batavia (former name of Jakarta)/
@@ -65326,7 +65339,7 @@
 バルトロメウ /(u) Bartolomeu/
 バルトロメウジアス /(p) Bartolomeu Dias/
 バルトロメオ /(s) Bartolomeo/Bartolommeo/
-バルトロ氷河 [バルトロひょうが] /(p) Baltoro Glaciel (glacier)/
+バルトロ氷河 [バルトロひょうが] /(p) Baltoro Glacier (glacier)/
 バルト海 [バルトかい] /(p) Baltic Sea/
 バルドー /(u) Bardot/
 バルドール /(p) Val d'Or/
@@ -67161,7 +67174,7 @@
 パンゼラ /(u) Panzera/
 パンゼラバイヨ /(u) Panzera-Baillot/
 パンソリ /(u) Pansori/
-パンター /(u) Panter/
+パンター /(obj) Panther (German WWII medium tank)/
 パンタグリュエル /(u) Pantagruel/
 パンタナール /(p) Pantanal/
 パンタナル /(p) Pantanal (wetland in South America)/
@@ -67367,7 +67380,7 @@
 ヒス /(u) His/Hiss/
 ヒスイ /(f) Hisui/
 ヒストレド山脈 [ヒストレドさんみゃく] /(p) Sierra de Jistredo/
-ヒスパー氷河 [ヒスパーひょうが] /(p) Hispar Glaciel (glacier)/
+ヒスパー氷河 [ヒスパーひょうが] /(p) Hispar Glacier (glacier)/
 ヒスパニア /(p) Hispania/
 ヒスパニオラ島 [ヒスパニオラとう] /(p) Hispaniola (island)/
 ヒスロップ /(u) Hislop/
@@ -67636,8 +67649,8 @@
 ヒラバイ山 [ヒラバイやま] /(p) Hirabaiyama/
 ヒラメ /(f) Hirame/
 ヒラリー /(s,f) Hilary/Hillary/Hillery/
+ヒラリー・シェパードターナー /(h) Hilary Shepard-Turner/
 ヒラリークリントン /(h) Hillary Clinton/
-ヒラリーシェパード・ターナー /(h) Hilary Shepard Turner/
 ヒラリースワンク /(h) Hilary Swank/
 ヒラリア /(u) Hilaria/
 ヒラリイ /(s,f) Hilary/Hillary/
@@ -67964,7 +67977,7 @@
 ビアナダモタ /(u) Vianna da Motta/
 ビアナデルボリョ /(p) Viana del Bollo/
 ビアナドカステロ /(p) Viana do Castelo (Portugal)/
-ビアフォ氷河 [ビアフォひょうが] /(p) Biafo Glaciel (glacier)/
+ビアフォ氷河 [ビアフォひょうが] /(p) Biafo Glacier (glacier)/
 ビアフラ /(p) Biafra/
 ビアフラ湾 [ビアフラわん] /(p) Bight of Biafra/
 ビアボーム /(s) Beerbohm/
@@ -69211,8 +69224,8 @@
 ピカラ岬 [ピカラみさき] /(p) Picara Point/
 ピカリング /(u) Pickerling/
 ピカルキビッツ /(u) Piekalkiewicz/
-ピカルディ /(p) Picardie (France)/
-ピカルディー /(u) Picardie/
+ピカルディ /(p) Picardie (France)/Picardy/
+ピカルディー /(p) Picardie (France)/Picardy/
 ピガ /(u) Piga/
 ピガニオル /(u) Piganiol/
 ピガフェッタ /(u) Pigafetta/
@@ -75626,7 +75639,7 @@
 プントフィホ /(p) Punto Fijo (Venezuela)/
 プントランド /(p) Puntland/
 プンピャンスキー /(u) Pumpyanskii/
-プンマー氷河 [プンマーひょうが] /(p) Punmah Glaciel (glacier)/
+プンマー氷河 [プンマーひょうが] /(p) Punmah Glacier (glacier)/
 ヘーアデーゲン /(u) Heerdegen/
 ヘーウッド /(p) Heywood/
 ヘーエ /(p) Hoheweg/
@@ -77040,6 +77053,7 @@
 ベベアール /(u) Bebear/
 ベベシレト岬 [ベベシレトみさき] /(p) Bebeshiretomisaki/
 ベベツ岳 [ベベツだけ] /(p) Bebetsudake/
+ベベルイ /(p) Beberui/
 ベベルイ川 [ベベルイかわ] /(p) Beberuikawa/
 ベベルイ川 [ベベルイがわ] /(p) Beberuigawa/
 ベベルイ零号線 [ベベルイぜろごうせん] /(p) Beberuizerogousen/
@@ -78064,7 +78078,7 @@
 ペドロミゲル /(p) Pedro Miguel/
 ペナ /(s) Pena/Penna/
 ペナー川 [ペナーがわ] /(p) Penner (river)/
-ペナイン山脈 [ペナインさんみゃく] /(p) Pennine Chain/
+ペナイン山脈 [ペナインさんみゃく] /(p) Pennines (England)/Pennine Chain/Pennine Hills/
 ペナクシュベツ川 [ペナクシュベツがわ] /(p) Penakushubetsugawa/
 ペナコリ川 [ペナコリかわ] /(p) Penakorikawa/
 ペナコレ川 [ペナコレかわ] /(p) Penakorekawa/
@@ -82762,8 +82776,8 @@
 マシニョン /(u) Massignon/
 マシノ /(f) Mashino/
 マシプ /(u) Macip/
-マシャード /(u) Machado/
-マシャド /(p) Machado/
+マシャード /(s) Machado/(p) Machado (Brazil)/
+マシャド /(s) Machado/(p) Machado (Brazil)/
 マシャドデアシス /(u) Machado de Assis/
 マシャム /(u) Masham/
 マシャン /(u) Machin/
@@ -83064,8 +83078,9 @@
 マチス /(g) Machisu/Matisse/Matthies/
 マチバー /(u) Mathivat/
 マチャード /(s) Machado y Ruiz/
+マチャード /(s) Machado/(p) Machado (Brazil)/
 マチャチェ山 [マチャチェさん] /(p) Machache (mountain)/
-マチャド /(u) Machado/
+マチャド /(s) Machado/(p) Machado (Brazil)/
 マチャドイモラレス /(s) Machado y Morales/
 マチャドイルイス /(s) Machado y Ruiz/
 マチャラ /(p) Machala (Ecuador)/
@@ -86019,6 +86034,7 @@
 ミリチュ /(u) Milic/
 ミリッシュ /(u) Mirisch/
 ミリッジビル /(p) Milledgeville/
+ミリテク /(pr) Militech (Cyberpunk series)/
 ミリテロ /(u) Militelo/
 ミリネア /(u) Milinaire/
 ミリネル /(u) Milner/
@@ -86986,7 +87002,6 @@
 メガトン /(u) Megaton/
 メガドラ /(pr) Mega Drive (abbr)/
 メガドライブ /(pr) (Sega) Mega Drive/(pr) MD (US equiv: Genesis)/
-メガネウラ /(u) Meganeura/
 メガネ岩 [メガネいわ] /(p) Meganeiwa/
 メガラ /(p) Megara/
 メガロポリス /(p) Megalopolis/
@@ -88576,7 +88591,7 @@
 モラル・マジョリティー /(o) Moral Majority (American political organization)/
 モラルト /(u) Moralt/
 モラルマジョリティー /(o) Moral Majority (American political organization)/
-モラレス /(u) Morales/
+モラレス /(s) Morales/
 モラレスデロスアンヘレス /(h) Morales de los Angeles/
 モラレスベルムデス /(h) Morales Bermudez/
 モラン /(u) Moran/Morand/Morin/
@@ -95539,6 +95554,7 @@
 ルモワン /(u) Lemoine/
 ルモンド /(pr) Le Monde (French newspaper)/
 ルヤンペナイ川 [ルヤンペナイがわ] /(p) Ruyanpenaigawa/
+ルラ /(h) Luiz Inácio "Lula" da Silva (1945.10.27-)/
 ルラーブ /(u) Relave/
 ルラシェ /(u) Relacher/
 ルラッシュ /(u) Rurarz/
@@ -99086,6 +99102,7 @@
 ワナンディ /(u) Wanandi/
 ワニアー /(u) Wannier/
 ワニタ /(u) Juanita/
+ワニノコ /(cr,fic) Totodile (Pokémon)/
 ワヌコ /(p) Huanuco/
 ワヌニ /(p) Huanuni/
 ワネ /(u) Vane/
@@ -116870,7 +116887,7 @@
 伊紗代 [いさよ] /(f) Isayo/
 伊紗乃 [いさの] /(u) Isano/
 伊紗美 [いさみ] /(f) Isami/
-伊邪那岐 [いさなぎ] /(dei) Izanagi (Shinto god)/
+伊邪那岐 [いざなぎ] /(dei) Izanagi (Shinto god)/
 伊釈加釈 [いじゃかじゃ] /(p) Ijakaja/
 伊釈加釈島 [いじゃかじゃじま] /(p) Ijakajajima/
 伊取 [いとり] /(s) Itori/
@@ -129132,7 +129149,7 @@
 壱岐瀬戸 [いきせと] /(p) Ikiseto/
 壱岐村 [いきむら] /(s) Ikimura/
 壱岐団地 [いきだんち] /(p) Ikidanchi/
-壱岐島 [いきしま] /(s) Ikishima/
+壱岐島 [いきしま] /(p) Iki Island/(s) Ikishima/
 壱岐尾 [いきお] /(s) Ikio/
 壱岐本 [いきもと] /(s) Ikimoto/
 壱休 [いっきゅう] /(u) Ikkyū/
@@ -132913,7 +132930,8 @@
 宇多天皇 [うだてんのう] /(h) Emperor Uda/Uda Tenno (867-931 CE, reigning: 887-897 CE)/
 宇多天皇陵 [うたてんのうりょう] /(p) Utatennouryō/
 宇多田 [うただ] /(s) Utada/
-宇多田ヒカル [うただヒカル] /(f,h) Utada Hikaru (1983.1-)/
+宇多田ヒカル [うただヒカル] /(h) Hikaru Utada (1983.1.19-; Japanese-American singer and songwriter)/
+宇多田光 [うただヒカル] /(h) Hikaru Utada (1983.1.19-; Japanese-American singer and songwriter)/
 宇多田照實 [うただてるざね] /(h) Utada Teruzane (1948.7.21-)/
 宇多也 [うたや] /(g) Utaya/
 宇多野 [うたの] /(s) Utano/
@@ -148216,7 +148234,7 @@
 塩原ダム [しおばらダム] /(p) Shiobara Dam/
 塩原恒夫 [しおばらつねお] /(h) Shiobara Tsuneo (1963.6.12-)/
 塩原新田 [しおばらしんでん] /(p) Shiobarashinden/
-塩原地下発電所 [しおばらちかはつでんしょ] /(p) Shiobara Undergound Power Station/
+塩原地下発電所 [しおばらちかはつでんしょ] /(p) Shiobara Underground Power Station/
 塩原町 [しおはらまち] /(p) Shioharamachi/
 塩原町 [しおばらまち] /(p) Shiobaramachi/
 塩原又策 [しおばらまたさく] /(h) Shiobara Matasaku (1877.1.10-1955.1.7)/
@@ -149567,7 +149585,7 @@
 奥裾花 [おくすそばな] /(p) Okususobana/
 奥裾花ダム [おくすそばなダム] /(p) Okususobana Dam/
 奥裾花自然園 [おくすそばなしぜんえん] /(p) Okususobanashizen'en/
-奥裾花地下発電所 [おくすそばなちかはつでんしょ] /(p) Okususobana Undergound Power Station/
+奥裾花地下発電所 [おくすそばなちかはつでんしょ] /(p) Okususobana Underground Power Station/
 奥世 [おくせ] /(u) Okuse/
 奥瀬 [おくせ] /(p,s) Okuse/
 奥瀬戸 [おくぜと] /(p) Okuzeto/
@@ -149678,7 +149696,7 @@
 奥村皓一 [おくむらこういち] /(h) Okumura Kōichi/
 奥多 [おくた] /(s) Okuta/
 奥多 [おくだ] /(s) Okuda/
-奥多々良木地下発電所 [おくたたらぎちかはつでんしょ] /(p) Okutataragi Undergound Power Station/
+奥多々良木地下発電所 [おくたたらぎちかはつでんしょ] /(p) Okutataragi Underground Power Station/
 奥多賀 [おくたが] /(p) Okutaga/
 奥多摩 [おくたま] /(p) Okutama/
 奥多摩駅 [おくたまえき] /(st) Okutama Station/
@@ -172772,6 +172790,7 @@
 火燧山 [ひうちやま] /(p) Hiuchiyama/
 火籠 [ひごもり] /(p) Higomori/
 火蜥蜴 [ひとかげ] /(wk) Salamander (poem by Octavio Paz)/
+火鉈 [ひなた] /(f,fic) Hinata/
 火霖 [ころな] /(f) Korona/
 珂菜 [かな] /(f) Kana/
 珂山 [かざん] /(g) Kazan/
@@ -195560,6 +195579,7 @@
 韓国古典文学研究所 [かんこくこてんぶんがくけんきゅうじょ] /(o) Korean Classics Research Institute/
 韓国航空宇宙研究所 [かんこくこうくううちゅうけんきゅうじょ] /(o) Korea Aerospace Research Institute/KARI/
 韓国高速鉄道 [かんこくこうそくてつどう] /(serv) Korea Train Express (South Korean bullet train service)/KTX/
+韓国国際協力団 [かんこくこくさいきょうりょくだん] /(o) Korea International Cooperation Agency/KOICA/
 韓国国立図書館 [かんこくこくりつとしょかん] /(o) National Library of Korea/
 韓国産業安全公団 [かんこくさんぎょうあんぜんこうだん] /(o) Korea Industrial Safety Corporation/Korea Occupational Safety and Health Administration/
 韓国取引所 [かんこくとりひきじょ] /(o) Korea Exchange/KRX/
@@ -223202,6 +223222,7 @@
 京浜運河 [けいひんうんが] /(p) Keihin'unga/
 京浜急行 [けいひんきゅうこう] /(c) Keikyu/
 京浜急行空港線 [けいひんきゅうこうくうこうせん] /(serv) Keihin Airport Line/
+京浜工業地帯 [けいひんこうぎょうちたい] /(p) Keihin Industrial Zone (industrial belt encompassing Tokyo, Kanagawa, and Saitama)/
 京浜港 [けいひんこう] /(p) Keihinkou/
 京浜港 [とうきょうこう] /(p) Toukyōkou/
 京浜大橋 [けいひんおおはし] /(p) Keihin'oohashi/
@@ -228390,7 +228411,7 @@
 玉原越 [たまはらごえ] /(p) Tamaharagoe/
 玉原企業団地 [たまはらきぎょうだんち] /(p) Tamaharakigyoudanchi/
 玉原湖 [たまはらこ] /(p) Tamaharako/
-玉原地下発電所 [たまはらちかはつでんしょ] /(p) Tamahara Undergound Power Station/
+玉原地下発電所 [たまはらちかはつでんしょ] /(p) Tamahara Underground Power Station/
 玉古 [たまこ] /(s) Tamako/
 玉戸 [たまど] /(p,s) Tamado/
 玉戸駅 [たまどえき] /(st) Tamado Station/
@@ -268327,7 +268348,7 @@
 御母衣 [みぼろ] /(p) Miboro/
 御母衣ダム [みぼろダム] /(p) Miboro Dam/
 御母衣湖 [みぼろこ] /(u) Miboroko/
-御母衣地下発電所 [みぼろちかはつでんしょ] /(p) Miboro Undergound Power Station/
+御母衣地下発電所 [みぼろちかはつでんしょ] /(p) Miboro Underground Power Station/
 御菩薩池 [みぞろけ] /(s) Mizoroke/
 御菩薩池 [みぞろげ] /(u) Mizoroge/
 御菩薩木 [みぞろき] /(s) Mizoroki/
@@ -298017,7 +298038,7 @@
 国際相撲連盟 [こくさいすもうれんめい] /(o) International Sumo Federation (highest body in amateur sumo)/
 国際総合水泳場 [こくさいそうごうすいえいじょう] /(p) Kokusaisougousuieijō/
 国際村 [こくさいむら] /(p) Kokusaimura/
-国際体育学会 [こくさいたいいくがっかい] /(o) Federation internationale deducation physique/
+国際体育学会 [こくさいたいいくがっかい] /(o) Fédération internationale d'éducation physique/
 国際体操連盟 [こくさいたいそうれんめい] /(o) International Gymnastics Federation/
 国際大学 [こくさいだいがく] /(o) Kokusai University/
 国際大学英語教授協会 [こくさいだいがくえいごきょうじゅきょうかい] /(o) International Association of University Professors of English/
@@ -298507,7 +298528,7 @@
 国府 [こくぶ] /(p,s) Kokubu/
 国府 [こふ] /(s) Kofu/
 国府遺跡 [こういせき] /(p) Kō Ruins/
-国府駅 [こくふえき] /(p) Kokufu Station/
+国府駅 [こくふえき] /(st) Kokufu Station/
 国府関 [こうせき] /(p) Kōseki/
 国府宮 [こうのみや] /(p) Kōnomiya/
 国府宮駅 [こうのみやえき] /(st) Kōnomiya Station/
@@ -360228,7 +360249,7 @@
 住吉 [すみよし] /(p,s) Sumiyoshi/
 住吉ちほ [すみよしちほ] /(h) Sumiyoshi Chiho (1979.6.24-)/
 住吉トンネル [すみよしトンネル] /(p) Sumiyoshi Tunnel/
-住吉駅 [すみよしえき] /(p) Sumiyoshi Station/
+住吉駅 [すみよしえき] /(st) Sumiyoshi Station/
 住吉屋 [すみよしや] /(s) Sumiyoshiya/
 住吉下 [すみよしした] /(p) Sumiyoshishita/
 住吉会 [すみよしかい] /(o) Sumiyoshi-kai (yakuza syndicate)/
@@ -410874,7 +410895,7 @@
 新高山城跡 [しんたかやまじょうせき] /(p) Shintakayama Castle Ruins/
 新高須トンネル [しんたかすトンネル] /(p) Shintakasu Tunnel/
 新高瀬川 [しんたかせがわ] /(p) Shintakasegawa/
-新高瀬川地下発電所 [しんたかせがわちかはつでんしょ] /(p) Shintakasegawa Undergound Power Station/
+新高瀬川地下発電所 [しんたかせがわちかはつでんしょ] /(p) Shintakasegawa Underground Power Station/
 新高石 [しんたかいし] /(p) Shintakaishi/
 新高倉 [しんたかくら] /(p) Shintakakura/
 新高町 [にいたかちょう] /(p) Niitakachō/
@@ -413327,7 +413348,7 @@
 新豊橋 [しんとよはし] /(p) Shintoyohashi/
 新豊橋駅 [しんとよはしえき] /(st) Shintoyohashi Station/
 新豊根ダム [しんとよねダム] /(p) Shintoyone Dam/
-新豊根地下発電所 [しんとよねちかはつでんしょ] /(p) Shintoyone Undergound Power Station/
+新豊根地下発電所 [しんとよねちかはつでんしょ] /(p) Shintoyone Underground Power Station/
 新豊洲駅 [しんとよすえき] /(st) Shintoyosu Station/
 新豊町 [しんゆたかまち] /(p) Shinyutakamachi/
 新豊津 [しんとよつ] /(p) Shintoyotsu/
@@ -416988,6 +417009,8 @@
 真嘉比 [まかび] /(p) Makabi/
 真夏 [まな] /(f) Mana/
 真夏 [まなつ] /(f,s) Manatsu/
+真夏の夜の淫夢 [まなつのよのいんむ] /(wk) Manatsu no Yo no Inmu (adult film)/A Midsummer Night's Lewd Dream/
+真夏の夜の淫夢 [まなつのよるのいんむ] /(wk) Manatsu no Yo no Inmu (adult film)/A Midsummer Night's Lewd Dream/
 真夏栄 [まなえ] /(f) Manae/
 真夏花 [まなか] /(f) Manaka/
 真夏海 [まなみ] /(f) Manami/
@@ -437582,7 +437605,7 @@
 政治 [まさはる] /(g) Masaharu/
 政治 [まさみち] /(g) Masamichi/
 政治思想学会 [せいじしそうがっかい] /(o) Japanese Conference for the Study of Political Thought/JCSPT/
-政治大学図書館 [せいじだいがくとしょかん] /(o) ChengChi Universirty Libraries/
+政治大学図書館 [せいじだいがくとしょかん] /(o) ChengChi University Libraries/
 政治郎 [せいじろう] /(m) Seijirō/
 政治郎 [まさじろう] /(m) Masajirō/
 政鹿 [まさしか] /(s) Masashika/
@@ -459700,7 +459723,7 @@
 石油記念館 [せきゆきねんかん] /(p) Sekiyu Memorial Hall/
 石油技術協会 [せきゆぎじゅつきょうかい] /(o) Japanese Association for Petroleum Technology/JAPT/
 石油共同備蓄場 [せきゆきょうどうびちくじょう] /(p) Sekiyukyōdoubichikujō/
-石油公団 [せきゆこうだ] /(c) Japan National Oil Corporation/
+石油公団 [せきゆこうだん] /(c) Japan National Oil Corporation/
 石油鉱業連盟 [せきゆこうぎょうれんめい] /(o) Japan Petroleum Development Association/
 石油鉱山 [せきゆこうざん] /(p) Sekiyukouzan/
 石油沢 [せきゆさわ] /(p) Sekiyusawa/
@@ -469196,7 +469219,6 @@
 川端駅 [かわばたえき] /(st) Kawabata Station/
 川端下 [かわはけ] /(s) Kawahake/
 川端茅舎 [かわばたぼうしゃ] /(h) Kawabata Bousha/
-川端茅舎 [かわばたぼぷしゃ] /(h) Kawabata Bousha/
 川端義明 [かわばたよしあき] /(h) Kawabata Yoshiaki (1951.10.7-)/
 川端橋 [かわばたばし] /(p) Kawabatabashi/
 川端玉章 [かわばたぎょくしょう] /(h) Kawabata Gyokushou/
@@ -492313,7 +492335,7 @@
 台湾原子力公社 [たいわんげんしりょくこうしゃ] /(o) Taiwan Power Company/
 台湾国民党 [たいわんこくみんとう] /(o) Taiwan Nationalist Party (dissolved 2020)/
 台湾手話 [たいわんしゅわ] /(u) Taiwan Sign Language/TSL/
-台湾省 [たいわんしょう] /(p) Taiwan Province/
+台湾省 [たいわんしょう] /(p) Taiwan Province (nominal ROC province, claimed PRC province)/
 台湾証券取引所 [たいわんしょうけんとりひきじょ] /(o) Taiwan Stock Exchange/TWSE/
 台湾積体電路製造 [たいわんせきたいでんろせいぞう] /(c) Taiwan Semiconductor Manufacturing Company/TSMC/
 台湾繊維連盟 [たいわんせんいれんめい] /(o) Taiwan Textile Federation/TTF/
@@ -492405,6 +492427,7 @@
 大カン [だいカン] /(p) Daikan/
 大ガイシコ [おおガイシコ] /(p) Oogaishiko/
 大キイ沢 [おおキイさわ] /(p) Ookiisawa/
+大キレット [だいきれっと] /(p) Daikiretto (V-shaped ridge in the Hida Mountains)/
 大ギラ [おおギラ] /(p) Oogira/
 大クツ沢 [おおクツさわ] /(p) Ookutsusawa/
 大クビト沢 [おおクビトさわ] /(p) Ookubitosawa/
@@ -498326,7 +498349,7 @@
 大切 [おおきり] /(p) Ookiri/
 大切 [おおぎり] /(p,s) Oogiri/
 大切橋 [だいきりばし] /(p) Daikiribashi/
-大切戸 [だいきれっと] /(p) Daikiretto/
+大切戸 [だいきれっと] /(p) Daikiretto (V-shaped ridge in the Hida Mountains)/
 大切沢 [おおきりさわ] /(p) Ookirisawa/
 大切谷 [おおぎりだに] /(p) Oogiridani/
 大切峠 [おおきりとうげ] /(u) Ookiritōge/
@@ -503643,6 +503666,7 @@
 大梨 [おおなし] /(p) Oonashi/
 大理 [おおり] /(s) Oori/
 大理 [たいり] /(f) Tairi/
+大理 [だいり] /(p) Dali (China)/
 大理石海岸 [だいりせきかいがん] /(p) Dairisekikaigan/
 大理石村 [だいりせきむら] /(p) Dairisekimura/
 大理石沢 [だいりせきざわ] /(p) Dairisekizawa/
@@ -513456,6 +513480,7 @@
 地下鉄東西線 [ちかてつとうざいせん] /(p) Chikatetsutouzaisen/
 地下鉄東豊線 [ちかてつひがしとよせん] /(p) Chikatetsuhigashitoyosen/
 地下鉄南北線 [ちかてつなんぼくせん] /(p) Chikatetsunanbokusen/
+地下鉄博物館 [ちかてつはくぶつかん] /(p) Tokyo Metro Museum/
 地家 [じけ] /(p) Jike/
 地家 [じげ] /(s) Jige/
 地家室 [じかむろ] /(p) Jikamuro/
@@ -527155,6 +527180,7 @@
 鋳山 [いかけやま] /(s) Ikakeyama/
 鋳山 [いやま] /(s) Iyama/
 鋳師原 [いもじばら] /(p) Imojibara/
+鋳車 [いぐるま] /(s,fic) Iguruma/
 鋳場崎 [いばさき] /(s) Ibasaki/
 鋳銭司 [すぜんじ] /(p) Suzenji/
 鋳銭場 [いせんば] /(p) Isenba/
@@ -539091,7 +539117,7 @@
 椿草里 [つばきぞうり] /(p) Tsubakizouri/
 椿村 [つばきむら] /(s) Tsubakimura/
 椿台 [つばきだい] /(p) Tsubakidai/
-椿大神社 [つばきだいじんじゃ] /(p) Tsubakidai Shrine/
+椿大神社 [つばきおおかみやしろ] /(p) Tsubaki Grand Shrine/
 椿沢 [つばきさわ] /(s) Tsubakisawa/
 椿沢町 [つばきざわまち] /(p) Tsubakizawamachi/
 椿谷 [つばきたに] /(s) Tsubakitani/
@@ -545703,7 +545729,6 @@
 天福寺 [てんぷくじ] /(p) Tenpukuji/
 天福寺原 [でんぷくじばら] /(p) Denpukujibara/
 天文 [てんもん] /(p) Tenmon/
-天文科学館 [てんもんかがくかん] /(p) Tenmonkagakukan/
 天文学研究所 [てんもんがくけんきゅうじょ] /(o) Institute of Astronomy/IoA/
 天文館 [てんもんかん] /(p) Tenmonkan/
 天文館通 [てんもんかんどうり] /(p) Tenmonkandouri/
@@ -556784,6 +556809,7 @@
 東エルサレム [ひがしエルサレム] /(p) Higashierusaremu/
 東オサワ [ひがしオサワ] /(u) Higashiosawa/
 東オサワ信号場 [ひがしオサワしんごうじょう] /(p) Higashiosawashingoujō/
+東オングル島 [ひがしオングルとう] /(p) East Ongul Island (Antarctica)/
 東クルディスタン [ひがしクルディスタン] /(p) Iranian Kurdistan/East Kurdistan/Rojhelat/
 東ケ丘 [あずまがおか] /(p) Azumagaoka/
 東ケ丘 [ひがしがおか] /(p) Higashigaoka/
@@ -563825,6 +563851,7 @@
 淘江 [ゆりえ] /(s) Yurie/
 淘江 [ゆるえ] /(s) Yurue/
 淘子 [とうこ] /(f) Touko/
+淘宝 [タオバオ] /(serv) Taobao (Chinese online shopping platform)/
 淘宝網 [タオバオワン] /(serv) Taobao (Chinese online shopping platform)/
 湯 [たん] /(s) Tan/
 湯 [とう] /(s) Tou/
@@ -603092,7 +603119,6 @@
 八百富神社社叢 [やおとみじんじゃしゃそう] /(p) Yaotomijinjashasou/
 八百富町 [やおとみちょう] /(p) Yaotomichō/
 八百平 [はっぴゃくだいら] /(p) Happyakudaira/
-八百万の神 [やおよろずかみ] /(h) Yaoyorozu no Kami/
 八百稔 [やおとし] /(g) Yaotoshi/
 八百木 [やおき] /(s) Yaoki/
 八百野 [やおの] /(s) Yaono/
@@ -608855,6 +608881,7 @@
 秘田 [ひだ] /(s) Hida/
 秘都 [ひと] /(f) Hito/
 秘府略 [ひふりゃく] /(wk) Hifuryaku (Japanese proto-encyclopedia)/
+秘密軍事組織 [ひみつぐんじそしき] /(o) Organisation armée secrète/OAS/
 秘密尾 [ひみつお] /(p) Himitsuo/
 秘来子 [ぴくるす] /(f) Pikurusu/
 秘露 [ぺるぜ] /(p) Peruze/
@@ -630213,7 +630240,7 @@
 福田工業団地 [ふくでこうぎょうだんち] /(p) Fukude Industrial Park/
 福田幸広 [ふくだゆきひろ] /(h) Fukuda Yukihiro/
 福田幸弘 [ふくだゆきひろ] /(h) Fukuda Yukihiro (1924.12.3-1988.12.23)/
-福田康夫 [ふくだやすお] /(h) Yasuo Fukuda (1936.7.16-; prime minister of Japan 2007-2008)/
+福田康夫 [ふくだやすお] /(h) Yasuo Fukuda (1936.7.16-2026.10.22; prime minister of Japan 2007-2008)/
 福田恒存 [ふくだつねあり] /(h) Fukuda Tsuneari/
 福田浩子 [ふくだひろこ] /(h) Fukuda Hiroko (1975.3.14-)/
 福田甲子雄 [ふくだきねお] /(h) Fukuda Kineo/
@@ -648168,7 +648195,7 @@
 北の里 [きたのさと] /(p) Kitanosato/
 北の路 [きたのじ] /(p) Kitanoji/
 北ほうりょう [きたほうりょう] /(p) Kitahōryō/
-北ア [きたあ] /(u) Kitaa/
+北ア [きたア] /(p) Northern Alps (Japan) (abbr)/Hida Mountains/
 北アイルランド [きたアイルランド] /(p) Kitaairurando/
 北アイルランド警察庁 [きたアイルランドけいさつちょう] /(o) Police Service of Northern Ireland/PSNI/Royal Ulster Constabulary/
 北アルプス [きたアルプス] /(p) Northern Alps (Japan)/Hida Mountains/
@@ -651859,7 +651886,7 @@
 北方部 [きたほうべ] /(p) Kitahoube/
 北方文化博物館 [きたかたぶんかはくぶつかん] /(p) Kitakata Cultural Museum/
 北方民族資料館 [ほっぽうみんぞくしりょうかん] /(p) Hoppouminzokushiryōkan/
-北方領土 [ほっぽうりょうど] /(p) Southern Kuril Islands (administered by Russia, claimed by Japan)/Northern Territories/
+北方領土 [ほっぽうりょうど] /(p) Northern Territories (administered by Russia, claimed by Japan)/Southern Kuril Islands/
 北方領土の日 [ほっぽうりょうどのひ] /(ev) Northern Territories Day (February 7)/
 北方領土問題対策協会 [ほっぽうりょうどもんだいたいさくきょうかい] /(o) Northern Territories Issue Association/
 北豊中 [きたとよなか] /(p) Kitatoyonaka/
@@ -659119,7 +659146,7 @@
 俣野川 [またのがわ] /(p) Matanogawa/
 俣野川ダム [またのがわダム] /(p) Matanogawa Dam/
 俣野川橋 [またのがわばし] /(p) Matanogawabashi/
-俣野川地下発電所 [またのがわちかはつでんしょ] /(p) Matanogawa Undergound Power Station/
+俣野川地下発電所 [またのがわちかはつでんしょ] /(p) Matanogawa Underground Power Station/
 俣野町 [またのちょう] /(p) Matanochō/
 俣野敏子 [またのとしこ] /(h) Matano Toshiko/
 俣落 [またおち] /(p) Mataochi/
@@ -660658,6 +660685,7 @@
 万世佳 [まよか] /(f) Mayoka/
 万世吉 [まよきち] /(g) Mayokichi/
 万世橋 [まんせいばし] /(p) Manseibashi/
+万世橋駅 [まんせいばしえき] /(st) Manseibashi Station/
 万世実 [まよみ] /(f) Mayomi/
 万世町 [ばんせいちょう] /(p) Banseichō/
 万世町 [まんせいちょう] /(p) Manseichō/
@@ -668784,6 +668812,8 @@
 明達 [あきみち] /(u) Akimichi/
 明達 [はるたつ] /(u) Harutatsu/
 明達 [みょうたつ] /(g) Myōtatsu/
+明辰 [あきたつ] /(m) Akitatsu/
+明辰 [あきのぶ] /(m) Akinobu/
 明辰川 [めいしんがわ] /(p) Meishingawa/
 明谷 [あかたに] /(s) Akatani/
 明谷 [あかだに] /(s) Akadani/
@@ -677309,7 +677339,7 @@
 野村 [のむら] /(p,s) Nomura/
 野村るり子 [のむらるりこ] /(h) Nomura Ruriko/
 野村ダム [のむらダム] /(p) Nomura Dam/
-野村ホールディングス [のむらホールディングス] /(c) Nomura Holdings (Japanese securites firm)/
+野村ホールディングス [のむらホールディングス] /(c) Nomura Holdings (Japanese securities firm)/
 野村一成 [のむらいっせい] /(h) Nomura Issei/
 野村一里塚 [のむらいちりづか] /(p) Nomuraichirizuka/
 野村悦夫 [のむらえつお] /(h) Nomura Etsuo (1935-)/
@@ -696977,7 +697007,7 @@
 羊帝 [ようてい] /(p) Yōtei/
 羊蹄 [ようてい] /(p) Yōtei/
 羊蹄丸 [ようていまる] /(p) Yōteimaru/
-羊蹄山 [ようていざん] /(u) Yōteizan/
+羊蹄山 [ようていざん] /(p) Mount Yōtei/
 羊蹄山自然公園 [ようていざんしぜんこうえん] /(p) Yōteizanshizen Park/
 羊田 [ひつじだ] /(s) Hitsujida/
 羊奈 [よな] /(f) Yona/
@@ -724191,6 +724221,7 @@
 惑涯岬 [わくがいみさき] /(p) Wakugaimisaki/
 惑実 [わくみ] /(f) Wakumi/
 惑星 [わくせい] /(h) Wakusei/
+惑星大戦争 [わくせいだいせんそう] /(wk) The War in Space (1977 film)/
 惑星連邦 [わくせいれんぽう] /(o) United Federation of Planets (Star Trek)/
 惑美 [わくみ] /(f) Wakumi/
 枠 [はすお] /(u) Hasuo/
