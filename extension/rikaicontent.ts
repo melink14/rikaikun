@@ -64,6 +64,14 @@ type Rikaichan = {
   timer?: number;
 };
 
+/**
+ * The maximum number of characters, starting at the hovered character, that are
+ * sent to the dictionary for lookup. Some dictionary entries (long phrases and
+ * the names of laws) are around 40 characters long and can never be matched if
+ * this is shorter than they are.
+ */
+const MAX_LOOKUP_LENGTH = 40;
+
 class RcxContent {
   private altView = 0;
   private zoom = 0;
@@ -857,7 +865,7 @@ class RcxContent {
 
     // selection end data
     const selEndList: { node: CharacterData; offset: number }[] = [];
-    const text = this.getTextFromRange(rp, ro, selEndList, 13 /* maxlength*/);
+    const text = this.getTextFromRange(rp, ro, selEndList, MAX_LOOKUP_LENGTH);
 
     this.lastSelEnd = selEndList;
     this.lastRo = ro;

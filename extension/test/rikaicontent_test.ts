@@ -75,6 +75,21 @@ describe('RcxContent', function () {
         );
       });
     });
+
+    describe('when given Japanese text longer than 13 characters', function () {
+      it('sends "xsearch" message with all of the text', function () {
+        const span = insertHtmlIntoDomAndReturnFirstTextNode(
+          '<span>ジェー・エム・ティー・アールは原子炉</span>'
+        );
+
+        executeShowForGivenNode(rcxContent, span);
+
+        expect(chrome.runtime.sendMessage).to.have.been.calledWithMatch(
+          { type: 'xsearch', text: 'ジェー・エム・ティー・アールは原子炉' },
+          sinon.match.any
+        );
+      });
+    });
   });
 
   describe('keydown', function () {
