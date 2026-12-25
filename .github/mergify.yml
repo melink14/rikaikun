@@ -69,3 +69,5 @@ priority_rules:
     conditions:
       - queue-name=dependabot
     priority: 2250
+merge_protections_settings:
+  auto_merge_conditions: true
