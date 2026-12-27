@@ -1,3 +1,5 @@
+import { SKIPPABLE } from './character_info';
+
 /** Helper class for Japanese Text To Speech. */
 class TTS {
   private static instance: TTS;
@@ -15,7 +17,15 @@ class TTS {
   }
 
   /** Plays text-to-speech audio for given Japanese text. */
-  play(text: string) {
+  play(selection: string) {
+    const text = selection.replaceAll(
+      String.fromCodePoint(SKIPPABLE.ZERO_WIDTH_NON_JOINER),
+      ''
+    );
+    if (!text) {
+      return;
+    }
+
     const now = new Date().valueOf();
     const limit = this.lastTime + 1000;
     if (text !== this.previousText || now > limit) {
