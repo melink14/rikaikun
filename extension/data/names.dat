@@ -147,7 +147,7 @@
 ＪＡ広島病院前駅 [ジェーエーひろしまびょういんまええき] /(st) JA Hiroshimabyōinmae Station/
 ＪＥＴＲＯ [ジェトロ] /(o) Japanese External Trade Organization/JETRO/
 ＪＩＣＡ [ジャイカ] /(o) Japan International Cooperation Agency (JICA)/
-ＪＭｎｅｄｉｃｔ [ジェイエムエヌイーディクト] /(wk) Japanese-Multilingual Named Entity Dictionary Project - Creation Date: 2026-09-28/
+ＪＭｎｅｄｉｃｔ [ジェイエムエヌイーディクト] /(wk) Japanese-Multilingual Named Entity Dictionary Project - Creation Date: 2026-12-28/
 ＪＯＣ [ジェーオーシー] /(o) Japan Olympic Committee/
 ＪＰＮＩＣ [ジェイピーニック] /(o) JPNIC/Japan Network Information Center/
 ＪＲ桂駅 [ジェイアールかつらえき] /(st) JR Katsura Station/
@@ -163,6 +163,7 @@
 ＫＫＫ [ケーケーケー] /(o) Ku Klux Klan/KKK/
 ＫＬＭ [ケーエルエム] /(c) Royal Dutch Airlines (Koninklijke Luchtvaart Maatschappij)/KLM/
 ＫＯＰＦ [コップ] /(o) Federacio de Proletaj Kultur-Organizoj Japanaj (1931-1934)/Japanese Federation of Proletarian Culture Organizations/KOPF/
+Ｋｉｍｉ [キミ] /(pr) Kimi (family of large language models by Moonshot AI)/
 Ｋパン [ケイパン] /(pr) K-brot (potato and rye wartime bread in Germany during WWI)/
 ＬＡＲＡ [ララ] /(o) Licensed Agency for Relief of Asia (LARA)/
 ＬＥＣ東京リーガルマインド大学院大学 [れっくとうきょうリーガルマインドだいがくいんだいがく] /(o) Tokyo University of Career Development/
@@ -4198,6 +4199,7 @@
 ちかぜ /(f) Chikaze/
 ちかな /(f) Chikana/
 ちかの /(f) Chikano/
+ちかはく /(p) Tokyo Metro Museum (abbr)/
 ちかほ /(f) Chikaho/
 ちかよ /(f) Chikayo/
 ちかり /(f) Chikari/
@@ -9195,6 +9197,7 @@
 アエラス /(u) Aeras/
 アエリアカピトリナ /(p) Aelia Capitolina/
 アエリアヌス /(u) Aelianus/
+アエルダリ /(fic) Aeldari (humanoid species in Warhammer 40,000)/
 アエルヒタム /(p) Ayer Hitam/
 アエルヒタム海峡 [アエルヒタムかいきょう] /(p) Selat Airhitam (channel)/
 アエロジル /(pr) Aerosil/
@@ -9825,11 +9828,15 @@
 アゼチ /(p) Azechi/
 アゼチ岬 [アゼチみさき] /(p) Azechimisaki/
 アゼツ /(p) Azetsu/
+アゼベード /(s) Azevedo/
+アゼベド /(s) Azevedo/
 アゼリー /(u) Azeri/
 アゼルバイジャン /(p) Azerbaijan/
 アゼルバイジャンソビエト社会主義共和国 [アゼルバイジャンソビエトしゃかいしゅぎきょうわこく] /(p) (former) Azerbaijan Soviet Socialist Republic/Azerbaijan SSR/AzSSR/
 アゼルリドー /(p) Azay-le-Rideau (France)/
 アゼンムール /(p) Azemmour (Morocco)/
+アゼヴェード /(s) Azevedo/
+アゼヴェド /(s) Azevedo/
 アソール /(u) Athol/
 アソゲス /(p) Azogues (Ecuador)/
 アソサ /(p) Asosa/
@@ -10369,7 +10376,7 @@
 アパラチア山脈 [アパラチアさんみゃく] /(p) Appalachian Mountains/
 アパラチコーラ川 [アパラチコーラがわ] /(p) Apalachicola (river)/
 アパラチ湾 [アパラチわん] /(p) Apalachee Bay/
-アパリ /(p) Aparri (Philipines)/
+アパリ /(p) Aparri (Philippines)/
 アパリー /(u) Apperley/
 アパリシオ /(u) Aparicio/
 アパレシーダ /(p) Aparecida (Brazil)/
@@ -11245,9 +11252,10 @@
 アリスウォーカー /(h) Alice Walker/
 アリススプリングス /(p) Alice Springs (Australia)/
 アリススプリングズ /(p) Alice Springs (Australia)/
+アリスター /(m) Alistair/Alister/
 アリスタルコス /(u) Aristarkhos/
 アリステーオ /(u) Aristeo/
-アリステア /(u) Alistair/
+アリステア /(m) Alistair/Alister/
 アリステアマクリーン /(h) Alistair Maclean/
 アリスティデス /(u) Aristeides/
 アリスティド /(u) Aristide/
@@ -12605,7 +12613,7 @@
 アンプル岬 [アンプルみさき] /(p) Cap d'Ambre/
 アンヘラ /(u) Angela/
 アンヘル /(u) Angel/
-アンヘレス /(p) Angeles (Philipines)/
+アンヘレス /(p) Angeles (Philippines)/
 アンベー /(u) Anbeh/
 アンベードカル /(u) Ambedkar/
 アンベール /(p) Ambert/Amber (India)/Humbert/Imbert/
@@ -14020,7 +14028,7 @@
 イライシャ /(u) Elisha/
 イライジャ /(u) Elijah/
 イライジャウッド /(h) Elijah Wood/
-イラガン /(p) Ilagan (Philipines)/
+イラガン /(p) Ilagan (Philippines)/
 イラク /(p) Iraq/
 イラクボ /(p) Irakubo/
 イラクリ /(u) Irakli/
@@ -14095,7 +14103,7 @@
 イリオン /(p) Ilion/
 イリカザフ /(p) Ili Kazak (China)/
 イリガライ /(u) Irigaray/
-イリガン /(p) Iligan (Philipines)/
+イリガン /(p) Iligan (Philippines)/
 イリコ /(f) Iriko/
 イリゴイェン /(u) Irigoyen/
 イリチ川 [イリチがわ] /(p) Ilych (river)/
@@ -14466,7 +14474,7 @@
 インビ岳 [インビだけ] /(p) Inbidake/
 インピー /(u) Impey/
 インファシェッリ /(u) Infascelli/
-インファンタ /(p) Infanta (Philipines)/
+インファンタ /(p) Infanta (Philippines)/
 インファンチエフ /(u) Infantev/
 インファンテ /(u) Infante/
 インファンテス /(p) Infantes/
@@ -14769,6 +14777,7 @@
 ウィジェル /(u) Wieger/
 ウィスウェル /(u) Wiswell/
 ウィスウォツキ /(u) Wislocki/
+ウィスカス /(pr) Whiskas/
 ウィスケランドス /(u) Whiskerandos/
 ウィスコンシン /(p) Wisconsin/
 ウィスコンシンデルズ /(p) Wisconsin Dells/
@@ -14958,7 +14967,7 @@
 ウィラ山 [ウィラさん] /(p) Nevado de Huila/
 ウィリー /(u) Willey/
 ウィリーマイン /(u) Willemien/
-ウィリアム /(u) Wiliam/William/
+ウィリアム /(g,s) William/Wiliam/
 ウィリアム・シェークスピア /(h) William Shakespeare/
 ウィリアム・シェイクスピア /(h) William Shakespeare/
 ウィリアム・シャーマン /(h) William Sherman/
@@ -14985,7 +14994,7 @@
 ウィリアムジョーンズ /(h) William Jones/
 ウィリアムス /(u) Wiriamusu/
 ウィリアムスワードバロウズ /(h) William Seward Burroughs/
-ウィリアムスン /(s) Willamson/
+ウィリアムスン /(s) Williamson/
 ウィリアムズ /(u) Williams/
 ウィリアムズタウン /(p) Williamstown/
 ウィリアムズバーグ /(p) Williamsburg/
@@ -15014,7 +15023,7 @@
 ウィリアムモリスヒューズ /(h) William Morris Hughes/
 ウィリアムライオンズ /(h) William Lyons/
 ウィリアムレンキスト /(h) William Hubbs Rehnquist/
-ウィリアムローズ /(h) Willilam Lawes/
+ウィリアムローズ /(h) William Lawes/
 ウィリザウ /(p) Willisau/
 ウィリス /(u) Willis/
 ウィリストン /(p) Williston/
@@ -15023,7 +15032,7 @@
 ウィリマンチク /(p) Willimantic/
 ウィリンガム /(u) Willingham/
 ウィリンドン /(u) Willingdon/
-ウィル /(m) Will/(p) Wil/
+ウィル /(m) Will/Wil/(p) Wil/
 ウィル・スミス /(h) Will Smith/
 ウィルカーソン /(s) Wilkerson/
 ウィルカニア /(p) Wilcannia/
@@ -18185,6 +18194,8 @@
 エノスバーグフォールズ /(p) Enosburg Falls/
 エノバーバス /(u) Enobarbus/
 エノミヤラサール /(u) Enomiya-Lassalle/
+エノラ・ゲイ /(obj) Enola Gay (B-29 bomber)/
+エノラゲイ /(obj) Enola Gay (B-29 bomber)/
 エノンゲル /(p) Enanger/
 エバ /(g) Eba/Eva/
 エバーグリーンバーク /(p) Evergreen Park/
@@ -19142,7 +19153,7 @@
 エンガチク島 [エンガチクとう] /(p) Ngatik (island)/
 エンガディーン /(p) Engadin (Switzerland)/
 エンガディン /(u) Engadine/
-エンガニョ岬 [エンガニョみさき] /(p) Cape Engano (Philipines)/
+エンガニョ岬 [エンガニョみさき] /(p) Cape Engano (Philippines)/
 エンガニヨ岬 [エンガニヨみさき] /(p) Cabo Engaho (Dominica)/
 エンガノ島 [エンガノとう] /(p) Enggano (island)/
 エンガマン /(u) Engerman/
@@ -20103,7 +20114,7 @@
 オサマ・ビン・ラディン /(h) Osama bin Laden/
 オサマ・ビンラディン /(h) Osama bin Laden/
 オサマビンラディン /(h) Osama bin Laden/
-オサミス /(p) Ozamiz (Philipines)/
+オサミス /(p) Ozamiz (Philippines)/
 オサム /(g) Osamu/
 オサラッペ川 [オサラッペがわ] /(p) Osarappegawa/
 オサリバン /(u) O'Sullivan/
@@ -21286,7 +21297,7 @@
 オルメード /(u) Olmedo/
 オルメテック /(u) Olmetec/
 オルメルト /(u) Olmert/
-オルモク /(p) Ormoc (Philipines)/
+オルモク /(p) Ormoc (Philippines)/
 オルモス /(u) Olmos/
 オルモック湾 [オルモックわん] /(p) Ormoc Bay/
 オルランディ /(u) Orlandi/
@@ -21419,7 +21430,7 @@
 オロモウツ /(p) Olomouc (Czech, Slovak)/
 オロロップ沢 [オロロップさわ] /(p) Ororoppusawa/
 オロロン川 [オロロンがわ] /(p) Gave d'Oloron (river)/
-オロンガポ /(p) Olongapo (Philipines)/
+オロンガポ /(p) Olongapo (Philippines)/
 オロンゼー海峡 [オロンゼーかいきょう] /(p) Passage of Oronsay/
 オロン岳 [オロンだけ] /(p) Orondake/
 オロ沢 [オロさわ] /(p) Orosawa/
@@ -22080,7 +22091,7 @@
 カガヤン /(p) Cagayan/
 カガヤン・デ・オロ /(p) Cagayan de Oro/
 カガヤンスル島 [カガヤンスルとう] /(p) Cagayan Sulu (island)/
-カガヤンデオロ /(p) Cagayan de Oro (Philipines)/
+カガヤンデオロ /(p) Cagayan de Oro (Philippines)/
 カガヤン川 [カガヤンがわ] /(p) Cagayan River/
 カガラ山 [カガラやま] /(p) Kagarayama/
 カガリ /(f) Kagari/
@@ -23070,7 +23081,7 @@
 カバト国際ゴルフ場 [カバトこくさいゴルフじょう] /(p) Kabatokokusai Golf Links/
 カバド川 [カバドがわ] /(p) Cavado (river)/
 カバナ /(u) Cabana/
-カバナトゥアン /(p) Cabanatuan (Philipines)/
+カバナトゥアン /(p) Cabanatuan (Philippines)/
 カバナフ /(u) Kavanaugh/
 カバニス /(u) Cabanis/
 カバニャキンタ /(p) Cabanaquinta/
@@ -23942,6 +23953,7 @@
 カルカル /(u) Calcar/
 カルカル島 [カルカルとう] /(p) Karkar (island)/
 カルカロフ /(u) Karkaroff/
+カルカン /(pr) Kal Kan (cat food)/Whiskas/
 カルカン湖 [カルカンこ] /(p) Etang de Carcans (lake)/
 カルガト /(p) Kargat/
 カルガドスカラジョス島 [カルガドスカラジョスとう] /(p) Cargados Carajos Shoals/
@@ -24113,7 +24125,7 @@
 カルバシュ /(u) Karvas/
 カルバドス /(p) Calvados (France)/
 カルバハル /(u) Carvajal/
-カルバヨグ /(p) Calbayog (Philipines)/
+カルバヨグ /(p) Calbayog (Philippines)/
 カルバラ /(u) Karbala/
 カルバラー /(p) Karbala (Iraq)/
 カルバリ /(p) Calvary/Golgotha/
@@ -24364,7 +24376,7 @@
 カレ川 [カレがわ] /(p) Qareh Su (river)/
 カロ /(u) Callot/Caro/Karo/Qaro/
 カロー /(u) Carraud/Kalow/
-カローカン /(p) Caloocan (Philipines)/
+カローカン /(p) Caloocan (Philippines)/
 カロージオ /(u) Carosio/
 カローゾ /(u) Caroso/
 カロート /(u) Carroto/
@@ -24567,7 +24579,7 @@
 カンドラ /(p) Kandla/
 カンドル /(u) Candolle/
 カンドワ /(p) Khandwa (India)/
-カンドン /(p) Candon (Philipines)/
+カンドン /(p) Candon (Philippines)/
 カンドンブレ /(u) candomble/
 カンナ /(f) Kanna/
 カンナエ /(p) Cannae/Canne (Italy)/(ev) Battle of Cannae (216 BCE)/
@@ -24988,7 +25000,7 @@
 ガゴシアン /(u) Gagosian/
 ガサ /(p) Gasa (Bhutan)/
 ガサウェー /(p) Gassaway/
-ガサン /(p) Gasan (Philipines)/
+ガサン /(p) Gasan (Philippines)/
 ガサンクリ /(p) Gasan Kuli/
 ガザ /(p) Gaza/
 ガザウエト /(p) Ghazaouet/
@@ -25209,7 +25221,7 @@
 ガバルニー /(p) Gavarnie (France)/
 ガバン /(p) Ngabang (Indonesia)/Gaven/
 ガバンダ /(u) Gawanda/
-ガパン /(p) Gapan (Philipines)/
+ガパン /(p) Gapan (Philippines)/
 ガビイ /(p) Gabii/
 ガビオリ /(u) Gavioli/
 ガビニウス /(u) Gabinius/
@@ -25883,6 +25895,7 @@
 キエ子 [キエこ] /(f) Kieko/
 キオカク /(p) Keokuk/
 キオガ湖 [キオガこ] /(p) Kyoga Lake/
+キオクシア /(c) Kioxia (memory chip manufacturer)/
 キオス /(p) Chios/
 キオソーネ /(u) Chiossone/
 キオッジャ /(p) Chioggia (Italy)/
@@ -26255,11 +26268,10 @@
 キャサリーン /(f) Cathleen/Kathleen/
 キャサリン /(f) Katharine/Katherine/Katheryn/
 キャサリン・オブ・アラゴン /(h) Catherine of Aragon/
+キャサリン・ゼタジョーンズ /(h) Catherine Zeta-Jones/
 キャサリンオハラ /(h) Catharine O'Hara/
 キャサリンオブアラゴン /(h) Catherine of Aragon/
 キャサリングレアム /(h) Katherine Graham/
-キャサリンゼタ・ジョーンズ /(h) Catherine Zeta-Jones/
-キャサリンゼタジョーンズ /(h) Catherine Zeta-Jones/
 キャサリンヘップバーン /(h) Katharine Hepburn/
 キャサリンマコーミック /(h) Catherine McCormack/
 キャサリンマンスフィールド /(h) Katherine Mansfield/
@@ -26306,6 +26318,8 @@
 キャッチ /(u) Katch/
 キャッチ２２ [キャッチにじゅうに] /(wk) Catch-22 (film)/
 キャッチポール /(s) Catchpole/
+キャッチャー・イン・ザ・ライ /(wk) Catcher in the Rye (1951 novel by J. D. Salinger)/
+キャッチャーインザライ /(wk) Catcher in the Rye (1951 novel by J. D. Salinger)/
 キャッツ＆ドッグス [キャッツアンドドッグス] /(wk) Cats & Dogs (film)/
 キャッテル /(u) Cattell/
 キャット /(u) Catt/
@@ -26383,7 +26397,7 @@
 キャラン /(u) Karan/
 キャランウォルド /(u) Callanwolde/
 キャリー /(u) Carie/Carrie/Carry/
-キャリー・アンモス /(h) Carrie-Anne Moss/
+キャリーアン・モス /(h) Carrie-Anne Moss/
 キャリア /(u) Carrier/
 キャリアー /(u) Carrier/
 キャリオー /(u) Cariou/
@@ -30612,7 +30626,7 @@
 グラントアダムソン /(s) Grant-Adamson/
 グラントパーク /(p) Grant Park/
 グラントン /(u) Guranton/
-グランド /(u) Grand/Grantd/
+グランド /(u) Grand/Grant/
 グランドアイランド /(p) Grand Island/
 グランドキャニオン /(p) Grand Canyon/
 グランドケーマン島 [グランドケーマンとう] /(p) Grand Cayman (island)/
@@ -31743,6 +31757,7 @@
 ケイペル /(u) Capell/
 ケイポデリャノ /(u) Queipo de Llano/
 ケイマドス /(p) Queimados/
+ケイマン諸島 [ケイマンしょとう] /(p) Cayman Islands/
 ケイム /(u) Keim/Keime/
 ケイメン /(u) Kamen/
 ケイヨ /(f) Keiyo/
@@ -31821,7 +31836,7 @@
 ケセラセラ /(wk) Que Sera, Sera (song title)/Whatever Will Be, Will Be/
 ケセルマンターケル /(u) Kesselman-Turkel/
 ケゼール /(u) Kayser/
-ケソンシティー /(p) Quezon City (Philipines)/
+ケソンシティー /(p) Quezon City (Philippines)/
 ケタ /(p) Keta/
 ケタカ沢 [ケタカさわ] /(p) Ketakasawa/
 ケタメ /(p) Quetame/
@@ -32174,6 +32189,7 @@
 ケンタッキー湖 [ケンタッキーこ] /(p) Kentucky Lake/
 ケンタニ /(p) Kentani/
 ケンタル /(u) Quental/
+ケンタロス /(cr,fic) Tauros (Pokémon)/
 ケンダル /(u) Kendal/
 ケンダルビル /(p) Kendallville/
 ケンチ /(p) Kety/
@@ -33331,7 +33347,7 @@
 コタティンギ /(p) Kota Tinggi (Malaysia)/
 コタニ /(u) Kotani/
 コタノロ川 [コタノロかわ] /(p) Kotanorokawa/
-コタバト /(p) Cotabato (Philipines)/
+コタバト /(p) Cotabato (Philippines)/
 コタバル /(p) Kotabaru/
 コタバルー /(p) Kota Bahru (Malaysia)/
 コタバンバス /(p) Cotabambas/
@@ -33976,6 +33992,7 @@
 コリアー /(s) Collier/
 コリアー湾 [コリアーわん] /(p) Collier Bay/
 コリアス /(u) Kollias/
+コリアタイムス /(pr) The Korea Times/
 コリエ /(f) Korie/
 コリエル /(u) Coryell/
 コリエレ・デラ・セラ /(pr) Corriere Della Sera (Italian newspaper)/
@@ -34905,7 +34922,7 @@
 ゴーン /(s) Ghosn/
 ゴーント /(s) Gaunt/
 ゴーヴィンダ /(u) Govinda/
-ゴア /(p) Goa (India)/Gore/
+ゴア /(p) Goa (India)/(s) Gore/
 ゴア・ヴィダル /(h) Gore Vidal/
 ゴアールパーラ /(p) Goalpara (India)/
 ゴアズ /(u) Goaz/Gores/
@@ -36935,7 +36952,7 @@
 サンアントニオデタマナコ /(p) San Antonio de Tamanaco/
 サンアントニオデパドア /(p) Sao Antonio de Padua/
 サンアントニオデロスバニョス /(p) San Antonio de los Banos (Cuba)/
-サンアントニオ山 [サンアントニオさん] /(p) Mount San Antonio (Philipines)/San Antonio Peak/
+サンアントニオ山 [サンアントニオさん] /(p) Mount San Antonio (Philippines)/San Antonio Peak/
 サンアントニオ岬 [サンアントニオみさき] /(p) Cabo San Antonio/
 サンアントニョ /(u) San Antonio/
 サンアンドレアス /(p) San Andreas/
@@ -37168,7 +37185,7 @@
 サンタモニカ山地 [サンタモニカさんち] /(p) Santa Monica Mountains/
 サンタヤーナ /(s) Santayana/
 サンタヤナ /(s) Santayana/
-サンタルシア /(p) Santa Lucfa (Uruguay)/Santa Lucia (Philipines)/
+サンタルシア /(p) Santa Lucia (Uruguay)/Santa Lucia (Philippines)/
 サンタルシア山脈 [サンタルシアさんみゃく] /(p) Santa Lucia Range/
 サンタルシア川 [サンタルシアがわ] /(p) Rio Santa Lucia/Santa Luci'a/
 サンタルノー /(u) Saint-Arnaud/
@@ -37415,7 +37432,7 @@
 サンナビキ山 [サンナビキやま] /(p) Sannabikiyama/
 サンナビキ谷 [サンナビキだに] /(p) Sannabikidani/
 サンナム /(p) Sangnam/
-サンナルシソ /(p) San Narciso (Philipines)/
+サンナルシソ /(p) San Narciso (Philippines)/
 サンニコラウ島 [サンニコラウとう] /(p) Sao Nicolau (island)/
 サンニコラス /(p) San Nicolas (Argentina)/
 サンニコラスデロスアロヨス /(p) San Nicolas de los Arroyos (Argentina)/
@@ -37448,7 +37465,7 @@
 サンパウロ新聞 [サンパウロしんぶん] /(pr) São Paulo Shimbun (Japanese-Brazilian newspaper)/
 サンパウロ日伯援護協会 [サンパウロにっぱくえんごきょうかい] /(o) Beneficência Nipo-Brasileira de São Paulo (Japanese association in Brazil)/
 サンパスクアル /(p) San Pascual/
-サンパブロ /(p) San Pablo (Philipines)/
+サンパブロ /(p) San Pablo (Philippines)/
 サンパブロ湖 [サンパブロこ] /(p) San Pablo Reservoir/
 サンパブロ湾 [サンパブロわん] /(p) San Pablo Bay/
 サンパレス /(p) Sanparesu/
@@ -37559,7 +37576,7 @@
 サンホセデラスラハス /(p) San Jose de las Lajas (Cuba)/
 サンホルヘ湾 [サンホルヘわん] /(p) Golfo de San Jorge/
 サンボーン /(u) Sanborn/
-サンボアンガ /(p) Zamboanga (Philipines)/
+サンボアンガ /(p) Zamboanga (Philippines)/
 サンボトジ頭 [サンボトジかしら] /(p) Sanbotojikashira/
 サンボラ /(u) Sambora/
 サンボル /(p) Sambor/
@@ -37702,7 +37719,7 @@
 ザ・イエロー・モンキー /(group) The Yellow Monkey (rock band)/
 ザ・インタビュー /(wk) The Interview (2014 film)/
 ザ・カー /(wk) The Car (1977 film)/
-ザ・ソプラノズ哀愁のマフィア [ザソプラノズひげきのマフィア] /(wk) The Sopranos (TV series)/
+ザ・ソプラノズ哀愁のマフィア [ザソプラノズあいしゅうのマフィア] /(wk) The Sopranos (TV series)/
 ザ・ドリフターズ /(group) The Drifters/
 ザ・ビートルズ /(o) The Beatles/
 ザ・ビートルズ・グレイテスト・ストーリー /(wk) The Beatles As They Were (film)/
@@ -37899,7 +37916,7 @@
 ザスラフスカヤ /(u) Zaslavskaya/
 ザスロー /(u) Zaslow/
 ザセル /(wk) The Cell (film)/
-ザソプラノズ哀愁のマフィア [ザソプラノズひげきのマフィア] /(wk) The Sopranos (TV series)/
+ザソプラノズ哀愁のマフィア [ザソプラノズあいしゅうのマフィア] /(wk) The Sopranos (TV series)/
 ザソルジャー /(wk) The Soldier (film)/
 ザゾ /(u) Zazzo/
 ザゾフスキー /(s) Zazofsky/
@@ -38370,7 +38387,7 @@
 シアク川 [シアクがわ] /(p) Siak (river)/
 シアケー /(u) Csaky/
 シアターＸ [シアターカイ] /(h) Theater Kai/
-シアチェン氷河 [シアチェンひょうが] /(p) Siachen Glaciel (glacier)/
+シアチェン氷河 [シアチェンひょうが] /(p) Siachen Glacier (glacier)/
 シアチスタ /(p) Siatista/
 シアッシリ山 [シアッシリやま] /(p) Shiasshiriyama/
 シアティディス /(u) Siatidis/
@@ -41352,7 +41369,7 @@
 シラーズ /(u) Sharaz/
 シラード /(u) Szilard/
 シラーナ山 [シラーナさん] /(p) Sylana (mountain)/
-シライ /(p) Silay (Philipines)/Shirai/
+シライ /(p) Silay (Philippines)/Shirai/
 シライワ沢 [シライワざわ] /(p) Shiraiwazawa/
 シラウ川 [シラウがわ] /(p) Shiraugawa/
 シラエフ /(u) Silaev/
@@ -42953,7 +42970,7 @@
 ジャン・アルプ /(h) Jean Arp/
 ジャン・カルヴァン /(h) John Calvin/
 ジャン・クリストフ /(h) Jean-Christophe/
-ジャン・ジャック /(h) Jean-Jackques/
+ジャン・ジャック /(m,s) Jean-Jacques/
 ジャン・ジャック・ルソー /(h) Jean-Jacques Rousseau/
 ジャン・フィリップ /(h) Jean-Philippe/
 ジャン・ポール /(h) Jean-Paul/
@@ -46449,7 +46466,7 @@
 スリオティス /(u) Souliotis/
 スリカークラム /(p) Srikakulam (India)/
 スリカンタ山 [スリカンタさん] /(p) Srikanta (mountain)/
-スリガオ /(p) Surigao (Philipines)/
+スリガオ /(p) Surigao (Philippines)/
 スリクター /(u) Slichter/
 スリコフ /(s) Surikov/
 スリザリン /(u) Slytherin/
@@ -47587,7 +47604,7 @@
 セルバン /(u) Serban/
 セルバンシュレーベル /(u) Servan Schreiber/
 セルバンシュレベール /(u) Servan-Schreiber/
-セルバンテス /(p) Cervantes (Philipines)/
+セルバンテス /(p) Cervantes (Philippines)/
 セルバンデス /(u) Cervantes/
 セルバンドーニ /(u) Servandoni/
 セルパ /(p) Serpa/
@@ -48898,7 +48915,7 @@
 タールトン /(p) Tarlton/Tarleton/
 タールハイム /(u) Thalheim/
 タールベルク /(u) Thalberg/
-タール湖 [タールこ] /(p) Lake Taal (Philipines)/
+タール湖 [タールこ] /(p) Lake Taal (Philippines)/
 タール砂漠 [タールさばく] /(p) Thar Desert/
 ターレ /(u) Turre/
 ターレス /(u) Thales/
@@ -49201,7 +49218,7 @@
 タクラ湖 [タクラこ] /(p) Takla Lake/
 タクルガウン /(p) Thakurgaon/
 タクルドワラ /(p) Thakurdwara/
-タクロバン /(p) Tacloban (Philipines)/
+タクロバン /(p) Tacloban (Philippines)/
 タク子 [タクこ] /(f) Takuko/
 タグ /(g) Tagu/
 タグイ崎 [タグイざき] /(p) Taguizaki/
@@ -49444,6 +49461,7 @@
 タトイ /(p) Tatoi/
 タトゥーロ /(u) Turturro/
 タトゥリス /(u) Tatoulis/
+タトエバ /(serv) Tatoeba (online multilingual sentence system)/
 タトベリ /(p) Tutbury/
 タトラ山地 [タトラさんち] /(p) Tatra Mountains/
 タトリン /(u) Tatlin/
@@ -49838,6 +49856,7 @@
 タルソス /(p) Tarsus/
 タルタガル /(p) Tartagal/
 タルタコフ /(u) Tartakow/
+タルタコフスキー /(s) Tartakovsky/
 タルタリア /(u) Tartaglia/
 タルタロス /(u) Tartarus/
 タルダン /(p) Taroudant (Morocco)/
@@ -50348,7 +50367,7 @@
 ダグデール /(u) Dugdale/
 ダグニ /(u) Dagny/
 ダグハマーショルド /(h) Dag Hammarskjold/
-ダグパン /(p) Dagupan (Philipines)/
+ダグパン /(p) Dagupan (Philippines)/
 ダグマーラ /(u) Dagmara/
 ダグラス /(p) Douglas/Dauglass/Donglass/Douglass/
 ダグラス・マッカーサー /(h) Douglas MacArthur/
@@ -50549,7 +50568,7 @@
 ダノン /(u) Danon/
 ダハナ砂漠 [ダハナさばく] /(p) Ad Dahna (desert)/
 ダハブ /(u) Dahab/
-ダバオ /(p) Davao (Philipines)/
+ダバオ /(p) Davao (Philippines)/
 ダバオ湾 [ダバオわん] /(p) Davao Gulf/
 ダバカラ /(p) Dabakala/
 ダバルパナ /(p) Davar Panah/
@@ -51029,7 +51048,7 @@
 チーアン /(p) Jian/
 チーク /(u) Cheek/Cheke/
 チーグラー /(s) Ziegler/
-チーコ川 [チーコがわ] /(p) Chico (Philipines) (river)/
+チーコ川 [チーコがわ] /(p) Chico (Philippines) (river)/
 チーサシュ /(u) Cisar/
 チーザム /(u) Cheatham/
 チーシー /(p) Jixi/
@@ -51774,7 +51793,7 @@
 チャータリス /(u) Charteris/
 チャーダ /(u) Chadha/
 チャーダーエフ /(u) Chaadaev/
-チャーチ /(u) Chruch/Church/
+チャーチ /(s) Church/
 チャーチストリート /(p) Church Street/
 チャーチストレットン /(p) Church Stretton/
 チャーチマン /(u) Churchman/
@@ -53692,6 +53711,7 @@
 テオドール /(u) Theodore/
 テオドゥルフス /(u) Theodulfus/
 テオドシウス /(u) Theodosius/
+テオドシウス帝 [テオドシウスてい] /(h) Emperor Theodosius (346?-395 CE)/Theodosius I/
 テオドラ /(g) Teodora/
 テオドラキス /(u) Theodorakis/
 テオドラコプロス /(u) Theodoracopulos/
@@ -54636,7 +54656,6 @@
 ディッペル /(u) Dippel/
 ディツゲン /(u) Dietzgen/
 ディテルラン /(u) Dieterlen/
-ディディ /(u) Didi/
 ディディウス /(u) Didius/
 ディディウスユリアヌス /(u) Didius Julianus/
 ディディエ /(u) Didier/
@@ -55311,7 +55330,9 @@
 デメトラコポウロス /(u) Demetrakopoulos/
 デメトリアス /(p) Demetrias/
 デメトリアデス /(u) Demetriades/
+デメトリウス /(g) Demetrios/Demetrius/
 デメトリオ /(u) Demetrio/
+デメトリオス /(g) Demetrios/Demetrius/
 デメル /(u) Demel/
 デメロ /(s) De Mello/
 デメンガ /(u) Demenga/
@@ -58028,7 +58049,7 @@
 ドゥベンスキー /(u) Dubensky/
 ドゥホーニン /(u) Dukhonin/
 ドゥボー /(u) Devaulx/
-ドゥマゲテ /(p) Dumaguete (Philipines)/
+ドゥマゲテ /(p) Dumaguete (Philippines)/
 ドゥミ /(u) Demy/
 ドゥミー /(u) Demy/
 ドゥミーク /(u) Doumic/
@@ -59672,7 +59693,7 @@
 ナボイ /(p) Navoi/
 ナボコフ /(s) Nabokov/
 ナボコフの１ダース [ナボコフのワンダース] /(wk) Nabokov's Dozen (book)/
-ナボタス /(p) Navotas (Philipines)/
+ナボタス /(p) Navotas (Philippines)/
 ナボホア /(p) Navojoa (Mexico)/Novojoa/
 ナボポラッサル /(u) Nabopolassar/
 ナボレ /(u) Nabore/
@@ -61130,6 +61151,7 @@
 ネスメヤーノフ /(u) Nesmeyanov/
 ネスラー /(u) Nessler/
 ネスレ /(s,c) Nestlé/
+ネスレピュリナペットケア /(c) Nestlé Purina PetCare/
 ネスレ霞ヶ浦工場 [ネスレかすみがうらこうじょう] /(p) Nestlé Kasumigaura Factory/
 ネスレ工場 [ネスレこうじょう] /(p) Nestlé Factory/
 ネス湖 [ネスこ] /(p) Loch Ness/
@@ -62334,7 +62356,7 @@
 ハーレ /(u) Harre/
 ハーレー /(u) Harley/
 ハーレージョエルオスメント /(h) Haley Joel Osment/
-ハーレーダビッドソン /(s) Harley-Davidson/
+ハーレーダビッドソン /(s) Harley-Davidson/(c) Harley-Davidson (motor-cycle manufacturer)/
 ハーレーダビッドソン＆マルボロマン [ハーレーダビッドソンアンドマルボロマン] /(wk) Harley Davidson and the Marlboro Man (1991 film)/
 ハーレイ /(u) Harley/Herley/Hurley/
 ハーレク /(u) Halek/
@@ -63835,7 +63857,7 @@
 バーウェル /(u) Burwell/
 バーウォシユランジング /(p) Burwash Landing/
 バーウォン川 [バーウォンがわ] /(p) Barwon (river)/
-バーオ /(p) Baao (Philipines)/
+バーオ /(p) Baao (Philippines)/
 バーカー /(u) Barker/
 バーカーヴィル歴史公園 [バーカーヴィルれきしこうえん] /(p) Barkerville Historic Park/
 バーカムステッド /(p) Berkhamsted (UK)/
@@ -64303,7 +64325,7 @@
 バインホンゴル /(p) Bain Hongor/
 バインランド /(p) Vineland/
 バインリナックス /(pr) Vine Linux/
-バイ湖 [バイこ] /(p) Laguna de Bay (Philipines)/
+バイ湖 [バイこ] /(p) Laguna de Bay (Philippines)/
 バイ子 [バイこ] /(f) Baiko/
 バゥティスタ /(u) Bautista/
 バウ /(u) Bough/
@@ -64342,6 +64364,7 @@
 バウンダリー湾 [バウンダリーわん] /(p) Boundary Bay/
 バウンダル /(p) Baundal/
 バウンティフル /(p) Bountiful/
+バウンティ号の反乱 [バウンティごうのはんらん] /(wk,ev) Mutiny on the Bounty/
 バウンティ諸島 [バウンティしょとう] /(p) Bounty (islands)/
 バウンドブルック /(p) Bound Brook/
 バエ /(p) Valle/
@@ -64381,7 +64404,7 @@
 バガヴァッドギーター /(u) Bhagavadgita/
 バガ川 [バガがわ] /(p) Vaga (river)/
 バキュス /(u) Bacchus/
-バギオ /(p) Baguio (Philipines)/
+バギオ /(p) Baguio (Philippines)/
 バクー /(p) Baku (Azerbaijan)/
 バクーニン /(u) Bakunin/
 バクーバ /(p) Baquba/Baqubah (Iraq)/
@@ -64439,7 +64462,7 @@
 バコニエル山地 [バコニエルさんち] /(p) Bakonyer Mountains/
 バコニ山地 [バコニさんち] /(p) Bakony Hegyseg (mountain region)/
 バコリ /(p) Bacoli/
-バコロド /(p) Bacolod (Philipines)/
+バコロド /(p) Bacolod (Philippines)/
 バコン /(p) Bacon/
 バゴエ川 [バゴエがわ] /(p) Bagoe (river)/
 バゴット /(u) Bagot/
@@ -64602,6 +64625,7 @@
 バタイスク /(p) Bataysk (Russia)/
 バタイユ /(h) Georges Bataille/
 バタシー /(p) Battersea/
+バタネス州 [バタネスしゅう] /(p) Batanes (Philippines)/
 バタネン /(u) Vatanen/
 バタバノ /(p) Batabano/
 バタビア /(p) Batavia (former name of Jakarta)/
@@ -65326,7 +65350,7 @@
 バルトロメウ /(u) Bartolomeu/
 バルトロメウジアス /(p) Bartolomeu Dias/
 バルトロメオ /(s) Bartolomeo/Bartolommeo/
-バルトロ氷河 [バルトロひょうが] /(p) Baltoro Glaciel (glacier)/
+バルトロ氷河 [バルトロひょうが] /(p) Baltoro Glacier (glacier)/
 バルト海 [バルトかい] /(p) Baltic Sea/
 バルドー /(u) Bardot/
 バルドール /(p) Val d'Or/
@@ -65562,7 +65586,7 @@
 バンガイ諸島 [バンガイしょとう] /(p) Kepulauan Banggai (islands)/
 バンガスー /(p) Bangassou/
 バンガニ /(p) Vangani (India)/
-バンガル /(p) Bangar (Philipines)/
+バンガル /(p) Bangar (Philippines)/
 バンガロール /(p) Bangalore (India)/
 バンキア /(u) Bankier/
 バンキプル /(p) Bankipore/
@@ -66156,7 +66180,7 @@
 パゴダ公園 [パゴダこうえん] /(p) P'agoda Park/
 パゴダ塔 [パゴダとう] /(p) Pagodatou/
 パゴパゴ /(p) Pago Pago (Samoa)/
-パサイ /(p) Pasay (Philipines)/
+パサイ /(p) Pasay (Philippines)/
 パサオ /(p) Pasay/
 パサテンポ /(p) Passa Tempo/
 パサディナ /(p) Pasadena/
@@ -66177,7 +66201,7 @@
 パシェコ /(s) Pacheco/
 パシカニ /(p) Pasani/
 パシクル湖畔 [パシクルこはん] /(p) Pashikurukohan/
-パシグ /(p) Pasig (Philipines)/
+パシグ /(p) Pasig (Philippines)/
 パシケービチ /(s) Pashkevich/
 パシッチ /(u) Pasic/Pasii/
 パシネッティ /(u) Pasinetti/
@@ -66752,7 +66776,7 @@
 パラナ州 [ぱらなしゅう] /(p) Paraná state (Brazil)/
 パラナ川 [パラナがわ] /(p) Parana River/
 パラニ /(p) Palani/
-パラニャケ /(p) Paranaque (Philipines)/
+パラニャケ /(p) Paranaque (Philippines)/
 パラパラ /(p) Parapara/
 パラビアゴ /(p) Parabiago/
 パラビチーノ /(u) Pallavicino/
@@ -67161,7 +67185,7 @@
 パンゼラ /(u) Panzera/
 パンゼラバイヨ /(u) Panzera-Baillot/
 パンソリ /(u) Pansori/
-パンター /(u) Panter/
+パンター /(obj) Panther (German WWII medium tank)/
 パンタグリュエル /(u) Pantagruel/
 パンタナール /(p) Pantanal/
 パンタナル /(p) Pantanal (wetland in South America)/
@@ -67367,7 +67391,7 @@
 ヒス /(u) His/Hiss/
 ヒスイ /(f) Hisui/
 ヒストレド山脈 [ヒストレドさんみゃく] /(p) Sierra de Jistredo/
-ヒスパー氷河 [ヒスパーひょうが] /(p) Hispar Glaciel (glacier)/
+ヒスパー氷河 [ヒスパーひょうが] /(p) Hispar Glacier (glacier)/
 ヒスパニア /(p) Hispania/
 ヒスパニオラ島 [ヒスパニオラとう] /(p) Hispaniola (island)/
 ヒスロップ /(u) Hislop/
@@ -67636,8 +67660,8 @@
 ヒラバイ山 [ヒラバイやま] /(p) Hirabaiyama/
 ヒラメ /(f) Hirame/
 ヒラリー /(s,f) Hilary/Hillary/Hillery/
+ヒラリー・シェパードターナー /(h) Hilary Shepard-Turner/
 ヒラリークリントン /(h) Hillary Clinton/
-ヒラリーシェパード・ターナー /(h) Hilary Shepard Turner/
 ヒラリースワンク /(h) Hilary Swank/
 ヒラリア /(u) Hilaria/
 ヒラリイ /(s,f) Hilary/Hillary/
@@ -67788,7 +67812,7 @@
 ヒングゼン /(u) Hingsen/
 ヒングリー /(u) Hingley/
 ヒングル /(u) Hingle/
-ヒンゴーグ /(p) Gingoog (Philipines)/
+ヒンゴーグ /(p) Gingoog (Philippines)/
 ヒンシウス /(u) Hinschius/
 ヒンシェルウッド /(u) Hinshelwood/
 ヒンショー /(u) Hinshow/
@@ -67964,7 +67988,7 @@
 ビアナダモタ /(u) Vianna da Motta/
 ビアナデルボリョ /(p) Viana del Bollo/
 ビアナドカステロ /(p) Viana do Castelo (Portugal)/
-ビアフォ氷河 [ビアフォひょうが] /(p) Biafo Glaciel (glacier)/
+ビアフォ氷河 [ビアフォひょうが] /(p) Biafo Glacier (glacier)/
 ビアフラ /(p) Biafra/
 ビアフラ湾 [ビアフラわん] /(p) Bight of Biafra/
 ビアボーム /(s) Beerbohm/
@@ -69052,7 +69076,7 @@
 ピーボディ /(p) Peabody/
 ピーヤン /(p) Biyang/
 ピーユ /(u) Pilhes/
-ピーリ /(p) Pili (Philipines)/
+ピーリ /(p) Pili (Philippines)/
 ピーリー /(u) Peery/
 ピーリービート /(p) Pilibhit (India)/
 ピーリーレイス /(u) Piri Reis/
@@ -69211,8 +69235,8 @@
 ピカラ岬 [ピカラみさき] /(p) Picara Point/
 ピカリング /(u) Pickerling/
 ピカルキビッツ /(u) Piekalkiewicz/
-ピカルディ /(p) Picardie (France)/
-ピカルディー /(u) Picardie/
+ピカルディ /(p) Picardie (France)/Picardy/
+ピカルディー /(p) Picardie (France)/Picardy/
 ピガ /(u) Piga/
 ピガニオル /(u) Piganiol/
 ピガフェッタ /(u) Pigafetta/
@@ -69549,6 +69573,7 @@
 ピュリッツァー /(s) Pulitzer/(h) Pulitzer, Joseph (1847.4.10-1911.10.29; Hungarian-American publisher and philanthropist)/
 ピュリッツアー /(s) Pulitzer/(h) Pulitzer, Joseph (1847.4.10-1911.10.29; Hungarian-American publisher and philanthropist)/
 ピュリツァー /(s) Pulitzer/(h) Pulitzer, Joseph (1847.4.10-1911.10.29; Hungarian-American publisher and philanthropist)/
+ピュリナ /(c) Purina/
 ピュリニー・モンラッシェ /(p) Puligny-Montrachet/
 ピュリニーモンラッシェ /(p) Puligny-Montrachet/
 ピュルビツ /(u) Purvits/
@@ -73479,7 +73504,6 @@
 ブッセ /(s) Busse/(h) Busse, Carl (1872-1918; German poet)/
 ブッセート /(p) Busseto/
 ブッダ /(u) Buddha/
-ブッダガヤー /(p) Buddh Gaya (India)/
 ブッダゴーサ /(u) Buddhaghosa/
 ブッチ /(u) Butch/
 ブッチャー /(s) Butcher/
@@ -73502,7 +73526,7 @@
 ブツルリノフカ /(p) Buturlinovka/
 ブテレジ /(u) Buthelezi/
 ブト /(p) Bouto/
-ブトゥアン /(p) Butuan (Philipines)/
+ブトゥアン /(p) Butuan (Philippines)/
 ブトカマベツ川 [ブトカマベツがわ] /(p) Butokamabetsugawa/
 ブトバイス /(p) Budweis/
 ブトボ /(p) Butovo/
@@ -73548,7 +73572,7 @@
 ブフォン /(u) Buffon/
 ブフタール /(u) Wuchterl/
 ブフナー /(u) Buchner/
-ブブカ /(u) Bubka/
+ブブカ /(s) Bubka/
 ブブノフ /(s) Bubnov/
 ブベー /(p) Vevey (Switzerland)/
 ブベジェーンスキー /(u) Vvedenskii/
@@ -74727,7 +74751,7 @@
 プエルトピナスコ /(p) Puerto Pinasco/
 プエルトピリツ /(p) Puerto Piritu/
 プエルトプラタ /(p) Puert Plata/Puerto Plata/
-プエルトプリンセサ /(p) Puerto Princesa (Philipines)/
+プエルトプリンセサ /(p) Puerto Princesa (Philippines)/
 プエルトベリオ /(p) Puerto Berrio (Colombia)/
 プエルトベルムデス /(p) Puerto Bermudez/
 プエルトペニャスコ /(p) Puerto Penasco/
@@ -75318,6 +75342,7 @@
 プレー山 [プレーさん] /(p) Montagne Pele'e/
 プレアデス /(u) Pleiades/
 プレアハウザー /(u) Preahauser/
+プレイ・ドー /(pr) Play-Doh/Play-Dough/
 プレイアード /(u) Pleiade/
 プレイエル /(u) Pleyel/
 プレイオンライン /(serv) PlayOnline/
@@ -75331,6 +75356,9 @@
 プレイディ /(u) Plaidy/
 プレイト /(u) Prata/
 プレイトン /(u) Playten/
+プレイド /(c) Plaid/
+プレイドー /(pr) Play-Doh/Play-Dough/
+プレイドウ /(pr) Play-Doh/Play-Dough/
 プレイピアしらはま /(p) Pureipiashirahama/
 プレイピア白浜駅 [プレイピアしらはまえき] /(st) Pureipiashirahama Station/
 プレイフット /(u) Playfoot/
@@ -75626,7 +75654,7 @@
 プントフィホ /(p) Punto Fijo (Venezuela)/
 プントランド /(p) Puntland/
 プンピャンスキー /(u) Pumpyanskii/
-プンマー氷河 [プンマーひょうが] /(p) Punmah Glaciel (glacier)/
+プンマー氷河 [プンマーひょうが] /(p) Punmah Glacier (glacier)/
 ヘーアデーゲン /(u) Heerdegen/
 ヘーウッド /(p) Heywood/
 ヘーエ /(p) Hoheweg/
@@ -77040,6 +77068,7 @@
 ベベアール /(u) Bebear/
 ベベシレト岬 [ベベシレトみさき] /(p) Bebeshiretomisaki/
 ベベツ岳 [ベベツだけ] /(p) Bebetsudake/
+ベベルイ /(p) Beberui/
 ベベルイ川 [ベベルイかわ] /(p) Beberuikawa/
 ベベルイ川 [ベベルイがわ] /(p) Beberuigawa/
 ベベルイ零号線 [ベベルイぜろごうせん] /(p) Beberuizerogousen/
@@ -77955,6 +77984,7 @@
 ペテルファルビ /(u) Peterfalvi/
 ペテルブルグ /(p) Peterburg/
 ペテログラード /(p) Petrograd/
+ペディグリー /(c) Pedigree (pet food company)/
 ペデルセン /(u) Pedersen/
 ペデルツィーニ /(u) Pederzini/
 ペト /(u) Peto/
@@ -78064,7 +78094,7 @@
 ペドロミゲル /(p) Pedro Miguel/
 ペナ /(s) Pena/Penna/
 ペナー川 [ペナーがわ] /(p) Penner (river)/
-ペナイン山脈 [ペナインさんみゃく] /(p) Pennine Chain/
+ペナイン山脈 [ペナインさんみゃく] /(p) Pennines (England)/Pennine Chain/Pennine Hills/
 ペナクシュベツ川 [ペナクシュベツがわ] /(p) Penakushubetsugawa/
 ペナコリ川 [ペナコリかわ] /(p) Penakorikawa/
 ペナコレ川 [ペナコレかわ] /(p) Penakorekawa/
@@ -79364,7 +79394,7 @@
 ホレンシテイン /(u) Horenstein/
 ホレンシュテット /(p) Hollenstedt/
 ホレンダー /(u) Hollander/
-ホロ /(p) Jolo (Philipines)/
+ホロ /(p) Jolo (Philippines)/
 ホローグ /(p) Khorugh (Tajikistan)/Khorog/
 ホロート /(u) Groot/
 ホロべツナイ川 [ホロべツナイがわ] /(p) Horobetsunaigawa/
@@ -80403,7 +80433,7 @@
 ボンティ /(p) Bonthe (Siera Leone)/
 ボンテンペッリ /(u) Bontempelli/
 ボンディ /(u) Bondy/
-ボントク /(p) Bontoc (Philipines)/
+ボントク /(p) Bontoc (Philippines)/
 ボンド /(pr) Bond (brand of adhesive made by Konishi)/(s) Bond/(p) Bondo/
 ボンドク /(p) Bondoukou/
 ボンドク半島 [ボンドクはんとう] /(p) Bondoc Peninsula/
@@ -82149,7 +82179,7 @@
 マカッサル海峡 [マカッサルかいきょう] /(p) Makassar Straits/
 マカッチャン /(s) McCutchan/McCutcheon/
 マカテア島 [マカテアとう] /(p) Makatea (island)/
-マカティ /(p) Makati (Philipines)/
+マカティ /(p) Makati (Philippines)/
 マカト /(f) Makato/
 マカナイ川 [マカナイがわ] /(p) Makanaigawa/
 マカナフ /(s) McAnuff/
@@ -82762,8 +82792,8 @@
 マシニョン /(u) Massignon/
 マシノ /(f) Mashino/
 マシプ /(u) Macip/
-マシャード /(u) Machado/
-マシャド /(p) Machado/
+マシャード /(s) Machado/(p) Machado (Brazil)/
+マシャド /(s) Machado/(p) Machado (Brazil)/
 マシャドデアシス /(u) Machado de Assis/
 マシャム /(u) Masham/
 マシャン /(u) Machin/
@@ -83064,8 +83094,9 @@
 マチス /(g) Machisu/Matisse/Matthies/
 マチバー /(u) Mathivat/
 マチャード /(s) Machado y Ruiz/
+マチャード /(s) Machado/(p) Machado (Brazil)/
 マチャチェ山 [マチャチェさん] /(p) Machache (mountain)/
-マチャド /(u) Machado/
+マチャド /(s) Machado/(p) Machado (Brazil)/
 マチャドイモラレス /(s) Machado y Morales/
 マチャドイルイス /(s) Machado y Ruiz/
 マチャラ /(p) Machala (Ecuador)/
@@ -83714,7 +83745,7 @@
 マニュアス /(p) Manhuacu/
 マニュエル /(u) Mannuel/
 マニュミリン /(p) Manhumirim/
-マニラ /(p) Manila (Philipines)/
+マニラ /(p) Manila (Philippines)/
 マニラ湾 [マニラわん] /(p) Manila Bay/
 マニリウス /(u) Manilius/
 マニロウ /(u) Manilow/
@@ -84002,7 +84033,7 @@
 マライ半島 [マライはんとう] /(p) Malay Peninsula/
 マラウィ /(p) Malawi/
 マラウィー /(p) Mallawi (Egypt)/
-マラウイ /(p) Malawi/Marawi (Philipines)/
+マラウイ /(p) Malawi/Marawi (Philippines)/
 マラウイ湖 [マラウイこ] /(p) Lake Malawi/
 マラエテレ /(p) Malaetele/
 マラカ /(p) Malaca/Malake/
@@ -84842,7 +84873,7 @@
 マロヤロスラベツ /(p) Maloyaroslavets (Russia)/
 マロリー /(u) Mallory/Malory/
 マロル /(p) Marol/
-マロロス /(p) Malolos (Philipines)/
+マロロス /(p) Malolos (Philippines)/
 マロン /(u) Mallon/Malon/(f) Maron/
 マン /(f) Man/Mann/Manne/Meung/Mun/Munn/
 マンカリハ岬 [マンカリハみさき] /(p) Tandjung Mankalihat (cape)/
@@ -85673,7 +85704,8 @@
 ミニューチン /(u) Minuchin/
 ミニョー /(u) Mignot/
 ミニョーネ /(u) Mignone/
-ミニョン /(u) Mignon/
+ミニョン /(f) Mignon/
+ミニヨン /(f) Mignon/
 ミヌー /(u) Minou/
 ミヌーカ /(p) Minooka/
 ミヌーフ /(p) Minuf (Egypt)/
@@ -86019,6 +86051,7 @@
 ミリチュ /(u) Milic/
 ミリッシュ /(u) Mirisch/
 ミリッジビル /(p) Milledgeville/
+ミリテク /(pr) Militech (Cyberpunk series)/
 ミリテロ /(u) Militelo/
 ミリネア /(u) Milinaire/
 ミリネル /(u) Milner/
@@ -86986,7 +87019,6 @@
 メガトン /(u) Megaton/
 メガドラ /(pr) Mega Drive (abbr)/
 メガドライブ /(pr) (Sega) Mega Drive/(pr) MD (US equiv: Genesis)/
-メガネウラ /(u) Meganeura/
 メガネ岩 [メガネいわ] /(p) Meganeiwa/
 メガラ /(p) Megara/
 メガロポリス /(p) Megalopolis/
@@ -87258,7 +87290,7 @@
 メディチ /(u) Medici/
 メディック /(u) Medick/
 メディッチ /(u) Medici/
-メディナ /(u) Medina/
+メディナ /(p) Medina (Saudi Arabia)/
 メディナアンガリータ /(h) Medina Angarita/
 メディナシドニア /(h) Medina Sidonia/
 メディル /(u) Medill/
@@ -88576,7 +88608,7 @@
 モラル・マジョリティー /(o) Moral Majority (American political organization)/
 モラルト /(u) Moralt/
 モラルマジョリティー /(o) Moral Majority (American political organization)/
-モラレス /(u) Morales/
+モラレス /(s) Morales/
 モラレスデロスアンヘレス /(h) Morales de los Angeles/
 モラレスベルムデス /(h) Morales Bermudez/
 モラン /(u) Moran/Morand/Morin/
@@ -88928,7 +88960,7 @@
 モンタルト /(u) Montalto/
 モンタルド /(u) Montaldo/
 モンタルバーノ /(u) Montalbano/
-モンタルバン /(p) Montalban (Philipines)/
+モンタルバン /(p) Montalban (Philippines)/
 モンタルボ /(u) Montalvo/
 モンタレグレ /(p) Montalegre/
 モンタン /(u) Montand/
@@ -89413,7 +89445,7 @@
 ヤナ子 [ヤナこ] /(f) Yanako/
 ヤナ川 [ヤナがわ] /(p) Yana (river)/
 ヤナ沢 [ヤナさわ] /(p) Yanasawa/
-ヤニー /(u) Yanni/
+ヤニー /(g) Yanni/
 ヤニェス /(u) Yanez/
 ヤニグロ /(u) Janigro/
 ヤニコフスキー /(u) Janikovszky/
@@ -89516,12 +89548,14 @@
 ヤマンタウ山 [ヤマンタウさん] /(p) Yamantau (mountain)/
 ヤマン瀬 [ヤマンせ] /(p) Yamanse/
 ヤミノ沢 [ヤミノさわ] /(p) Yaminosawa/
+ヤム・ブランズ /(c) Yum! Brands/
 ヤムキノ /(p) Yamkino/
 ヤムスク /(p) Yamsk/
 ヤムスクロ /(u) Yamoussoukro/
 ヤムデナ島 [ヤムデナとう] /(p) Jamdena (island)/
 ヤムナ川 [ヤムナがわ] /(p) Yamuha (river)/
 ヤムニッツァー /(u) Jamnitzer/
+ヤムブランズ /(c) Yum! Brands/
 ヤムローズ /(u) Jamroz/
 ヤムワッカナ沢川 [ヤムワッカナさわがわ] /(p) Yamuwakkanasawagawa/
 ヤメ /(u) Jamme/
@@ -89637,6 +89671,8 @@
 ヤンツ /(u) Jantsch/
 ヤンツェック /(u) Jancsek/
 ヤンツォム /(u) Yangzom/
+ヤンデクス /(c) Yandex (Russian technology company)/
+ヤンデックス /(c) Yandex (Russian technology company)/
 ヤンドク /(p) Yangdok/
 ヤンヌ /(u) Yanne/
 ヤンネ /(u) Janne/
@@ -91072,7 +91108,7 @@
 ラエル /(u) Rael/
 ラオ /(u) Rao/Rauh/
 ラオール /(u) Raoul/
-ラオアグ /(p) Laoag (Philipines)/
+ラオアグ /(p) Laoag (Philippines)/
 ラオカイ /(p) Lao Kay/Lao-cai (Vietnam)/
 ラオコーン /(u) Laocoon/
 ラオコオン /(h) Laocoon (Trojan priest)/
@@ -92100,7 +92136,7 @@
 ラプラス /(u) Laplace/
 ラプラタ /(p) La Plata (Argentina)/
 ラプラタ川 [ラプラタがわ] /(p) Rio de La Plata/
-ラプラプ /(p) Lapu-lapu (Philipines)/
+ラプラプ /(p) Lapu-lapu (Philippines)/
 ラプランシュ /(u) Laplanche/
 ラプラント /(u) Laplante/
 ラプランド /(p) Lapland/
@@ -93625,6 +93661,7 @@
 リトモ /(f) Ritomo/
 リトル /(u) Little/
 リトル・ダンモウ /(p) Little Dunmow/
+リトル・ボーイ /(obj) Little Boy (atomic bomb dropped on Hiroshima)/
 リトル・ロック /(p) Little Rock/
 リトルイスタンブール /(p) little Istanbul/
 リトルウォバシュ川 [リトルウォバシュがわ] /(p) Little Wabash/Little Wkbash (river)/
@@ -93648,6 +93685,7 @@
 リトルフォーク川 [リトルフォークがわ] /(p) Little Fork (river)/
 リトルフォールズ /(p) Little Falls/
 リトルベルト山脈 [リトルベルトさんみゃく] /(p) Little Belt Mountains/
+リトルボーイ /(obj) Little Boy (atomic bomb dropped on Hiroshima)/
 リトルミズーリ川 [リトルミズーリがわ] /(p) Little Missouri (river)/
 リトルミンチ海峡 [リトルミンチかいきょう] /(p) The Little Minch (channel)/
 リトルメカチナ川 [リトルメカチナがわ] /(p) Little Mecatina (river)/
@@ -93762,7 +93800,7 @@
 リバロール /(u) Rivarol/
 リバロフ /(u) Ribalow/
 リバロロカナベーゼ /(p) Rivarolo Canavese/
-リパー /(p) Lipa (Philipines)/
+リパー /(p) Lipa (Philippines)/
 リパートン /(u) Ripa-ton/
 リパッティ /(u) Lipatti/
 リパブリカン川 [リパブリカンがわ] /(p) Republican (river)/
@@ -94322,7 +94360,7 @@
 リンガード /(u) Lingard/
 リンガーハット /(c) Ringer Hut/
 リンガイセン /(u) Ringeissen/
-リンガエン /(p) Lingayen (Philipines)/
+リンガエン /(p) Lingayen (Philippines)/
 リンガエン湾 [リンガエンわん] /(p) Lingayen Gulf/
 リンガフォン /(u) Linguaphone/
 リンガ諸島 [リンガしょとう] /(p) Kepulauan Lingga/Lingga Archipelago/
@@ -95122,7 +95160,7 @@
 ルス川 [ルスがわ] /(p) Russ (river)/
 ルセ /(p) Ruse (Bulgaria)/
 ルセイユ /(s) Rossell/
-ルセナ /(p) Lucena (Philipines)/
+ルセナ /(p) Lucena (Philippines)/
 ルセナデルシド /(p) Lucena del Cid/
 ルセラ /(p) Rusera/
 ルセル山 [ルセルさん] /(p) Gunung Leuser (mountain)/
@@ -95539,6 +95577,7 @@
 ルモワン /(u) Lemoine/
 ルモンド /(pr) Le Monde (French newspaper)/
 ルヤンペナイ川 [ルヤンペナイがわ] /(p) Ruyanpenaigawa/
+ルラ /(h) Luiz Inácio "Lula" da Silva (1945.10.27-)/
 ルラーブ /(u) Relave/
 ルラシェ /(u) Relacher/
 ルラッシュ /(u) Rurarz/
@@ -96065,7 +96104,7 @@
 レオニ /(u) Leoni/Lionni/
 レオニー /(u) Leonie/
 レオニーデ /(u) Leonide/
-レオニード /(u) Leonid/
+レオニード /(g) Leonid/
 レオニードクチマ /(h) Leonid Kuchma/
 レオニードフ /(u) Leonidov/
 レオニードヴィチ /(s) Leonidovich/
@@ -96123,7 +96162,7 @@
 レガシー /(pr) Legacy (Subaru car)/
 レガシィ /(pr) Legacy (Subaru car)/
 レガシィー /(pr) Legacy (Subaru car)/
-レガスピ /(p) Legaspi/Legaspi (Philipines)/Legazpi (Philipines)/
+レガスピ /(p) Legaspi/Legaspi (Philippines)/Legazpi (Philippines)/
 レガツォーニ /(u) Regazzoni/
 レガネス /(p) Leganes/
 レガメ /(u) Regamey/
@@ -97726,7 +97765,7 @@
 ロスノウ /(u) Rosnow/
 ロスバーグ /(u) Rothberg/
 ロスバウト /(u) Rosbaud/
-ロスバニョス /(p) Los Banos (Philipines)/
+ロスバニョス /(p) Los Banos (Philippines)/
 ロスバハ /(p) Rosbach/
 ロスビー /(u) Rossby/
 ロスビロス /(p) Los Vilos/
@@ -98045,7 +98084,7 @@
 ロノ /(u) Rono/
 ロノフ /(u) Ronov/
 ロハ /(p) Loja (Spain)/
-ロハス /(p) Rojas (Argentina)/Roxas (Philipines)/
+ロハス /(p) Rojas (Argentina)/Roxas (Philippines)/
 ロハスアバロス /(h) Rojas Avalos/
 ロハスピニャ /(h) Rojas Pinilla/
 ロハルシュ /(p) Lochalsh/
@@ -99086,6 +99125,7 @@
 ワナンディ /(u) Wanandi/
 ワニアー /(u) Wannier/
 ワニタ /(u) Juanita/
+ワニノコ /(cr,fic) Totodile (Pokémon)/
 ワヌコ /(p) Huanuco/
 ワヌニ /(p) Huanuni/
 ワネ /(u) Vane/
@@ -105150,6 +105190,7 @@
 阿弖流為 [あてるい] /(h) Aterui (?-802)/
 阿彌 [あみ] /(s) Ami/
 阿彌陀山 [あみださん] /(u) Amidasan/
+阿拉山口 [アラさんこう] /(p) Dzungarian Gate (China)/Altai Gap/
 阿暉乃 [あきの] /(f) Akino/
 阿暉野 [あきの] /(f) Akino/
 阿椰 [あや] /(f) Aya/
@@ -116870,7 +116911,7 @@
 伊紗代 [いさよ] /(f) Isayo/
 伊紗乃 [いさの] /(u) Isano/
 伊紗美 [いさみ] /(f) Isami/
-伊邪那岐 [いさなぎ] /(dei) Izanagi (Shinto god)/
+伊邪那岐 [いざなぎ] /(dei) Izanagi (Shinto god)/
 伊釈加釈 [いじゃかじゃ] /(p) Ijakaja/
 伊釈加釈島 [いじゃかじゃじま] /(p) Ijakajajima/
 伊取 [いとり] /(s) Itori/
@@ -122676,6 +122717,7 @@
 井の沢 [いのさわ] /(p) Inosawa/
 井の谷 [いのたに] /(p) Inotani/
 井の頭 [いのかしら] /(p) Inokashira/
+井の頭恩賜公園 [いのかしらおんしこうえん] /(p) Inokashira Park (Tokyo)/
 井の頭公園 [いのかしらこうえん] /(p) Inokashira Park/
 井の頭公園 [いのがしらこうえん] /(p) Inogashira Park/
 井の頭公園駅 [いのかしらこうえんえき] /(st) Inokashira Park Station/
@@ -129132,7 +129174,7 @@
 壱岐瀬戸 [いきせと] /(p) Ikiseto/
 壱岐村 [いきむら] /(s) Ikimura/
 壱岐団地 [いきだんち] /(p) Ikidanchi/
-壱岐島 [いきしま] /(s) Ikishima/
+壱岐島 [いきしま] /(p) Iki Island/(s) Ikishima/
 壱岐尾 [いきお] /(s) Ikio/
 壱岐本 [いきもと] /(s) Ikimoto/
 壱休 [いっきゅう] /(u) Ikkyū/
@@ -132913,7 +132955,8 @@
 宇多天皇 [うだてんのう] /(h) Emperor Uda/Uda Tenno (867-931 CE, reigning: 887-897 CE)/
 宇多天皇陵 [うたてんのうりょう] /(p) Utatennouryō/
 宇多田 [うただ] /(s) Utada/
-宇多田ヒカル [うただヒカル] /(f,h) Utada Hikaru (1983.1-)/
+宇多田ヒカル [うただヒカル] /(h) Hikaru Utada (1983.1.19-; Japanese-American singer and songwriter)/
+宇多田光 [うただヒカル] /(h) Hikaru Utada (1983.1.19-; Japanese-American singer and songwriter)/
 宇多田照實 [うただてるざね] /(h) Utada Teruzane (1948.7.21-)/
 宇多也 [うたや] /(g) Utaya/
 宇多野 [うたの] /(s) Utano/
@@ -148216,7 +148259,7 @@
 塩原ダム [しおばらダム] /(p) Shiobara Dam/
 塩原恒夫 [しおばらつねお] /(h) Shiobara Tsuneo (1963.6.12-)/
 塩原新田 [しおばらしんでん] /(p) Shiobarashinden/
-塩原地下発電所 [しおばらちかはつでんしょ] /(p) Shiobara Undergound Power Station/
+塩原地下発電所 [しおばらちかはつでんしょ] /(p) Shiobara Underground Power Station/
 塩原町 [しおはらまち] /(p) Shioharamachi/
 塩原町 [しおばらまち] /(p) Shiobaramachi/
 塩原又策 [しおばらまたさく] /(h) Shiobara Matasaku (1877.1.10-1955.1.7)/
@@ -149567,7 +149610,7 @@
 奥裾花 [おくすそばな] /(p) Okususobana/
 奥裾花ダム [おくすそばなダム] /(p) Okususobana Dam/
 奥裾花自然園 [おくすそばなしぜんえん] /(p) Okususobanashizen'en/
-奥裾花地下発電所 [おくすそばなちかはつでんしょ] /(p) Okususobana Undergound Power Station/
+奥裾花地下発電所 [おくすそばなちかはつでんしょ] /(p) Okususobana Underground Power Station/
 奥世 [おくせ] /(u) Okuse/
 奥瀬 [おくせ] /(p,s) Okuse/
 奥瀬戸 [おくぜと] /(p) Okuzeto/
@@ -149678,7 +149721,7 @@
 奥村皓一 [おくむらこういち] /(h) Okumura Kōichi/
 奥多 [おくた] /(s) Okuta/
 奥多 [おくだ] /(s) Okuda/
-奥多々良木地下発電所 [おくたたらぎちかはつでんしょ] /(p) Okutataragi Undergound Power Station/
+奥多々良木地下発電所 [おくたたらぎちかはつでんしょ] /(p) Okutataragi Underground Power Station/
 奥多賀 [おくたが] /(p) Okutaga/
 奥多摩 [おくたま] /(p) Okutama/
 奥多摩駅 [おくたまえき] /(st) Okutama Station/
@@ -172772,6 +172815,7 @@
 火燧山 [ひうちやま] /(p) Hiuchiyama/
 火籠 [ひごもり] /(p) Higomori/
 火蜥蜴 [ひとかげ] /(wk) Salamander (poem by Octavio Paz)/
+火鉈 [ひなた] /(f,fic) Hinata/
 火霖 [ころな] /(f) Korona/
 珂菜 [かな] /(f) Kana/
 珂山 [かざん] /(g) Kazan/
@@ -184741,6 +184785,8 @@
 赫子 [かくこ] /(f) Kakuko/
 赫彰郎 [てらしあきろう] /(h) Terashi Akirou/
 赫仁 [かくじん] /(g) Kakujin/
+赫図阿拉 [ヘトゥアラ] /(p) Hetu Ala (former Manchu city in Liaoning Province, China)/
+赫図阿拉 [ホトアラ] /(p) Hetu Ala (former Manchu city in Liaoning Province, China)/
 赫多 [かくた] /(s) Kakuta/
 赫太郎 [かくたろう] /(m) Kakutarō/
 赫宙 [かくちゅう] /(g) Kakuchuu/
@@ -195560,6 +195606,7 @@
 韓国古典文学研究所 [かんこくこてんぶんがくけんきゅうじょ] /(o) Korean Classics Research Institute/
 韓国航空宇宙研究所 [かんこくこうくううちゅうけんきゅうじょ] /(o) Korea Aerospace Research Institute/KARI/
 韓国高速鉄道 [かんこくこうそくてつどう] /(serv) Korea Train Express (South Korean bullet train service)/KTX/
+韓国国際協力団 [かんこくこくさいきょうりょくだん] /(o) Korea International Cooperation Agency/KOICA/
 韓国国立図書館 [かんこくこくりつとしょかん] /(o) National Library of Korea/
 韓国産業安全公団 [かんこくさんぎょうあんぜんこうだん] /(o) Korea Industrial Safety Corporation/Korea Occupational Safety and Health Administration/
 韓国取引所 [かんこくとりひきじょ] /(o) Korea Exchange/KRX/
@@ -223202,6 +223249,7 @@
 京浜運河 [けいひんうんが] /(p) Keihin'unga/
 京浜急行 [けいひんきゅうこう] /(c) Keikyu/
 京浜急行空港線 [けいひんきゅうこうくうこうせん] /(serv) Keihin Airport Line/
+京浜工業地帯 [けいひんこうぎょうちたい] /(p) Keihin Industrial Zone (industrial belt encompassing Tokyo, Kanagawa, and Saitama)/
 京浜港 [けいひんこう] /(p) Keihinkou/
 京浜港 [とうきょうこう] /(p) Toukyōkou/
 京浜大橋 [けいひんおおはし] /(p) Keihin'oohashi/
@@ -228390,7 +228438,7 @@
 玉原越 [たまはらごえ] /(p) Tamaharagoe/
 玉原企業団地 [たまはらきぎょうだんち] /(p) Tamaharakigyoudanchi/
 玉原湖 [たまはらこ] /(p) Tamaharako/
-玉原地下発電所 [たまはらちかはつでんしょ] /(p) Tamahara Undergound Power Station/
+玉原地下発電所 [たまはらちかはつでんしょ] /(p) Tamahara Underground Power Station/
 玉古 [たまこ] /(s) Tamako/
 玉戸 [たまど] /(p,s) Tamado/
 玉戸駅 [たまどえき] /(st) Tamado Station/
@@ -229032,7 +229080,9 @@
 玉留 [たまる] /(u) Tamaru/
 玉竜 [たまりゅう] /(s) Tamaryū/
 玉竜寺 [ぎょくりゅうじ] /(p) Gyokuryūji/
+玉竜雪山 [ぎょくりょうせつざん] /(p) Jade Dragon Snow Mountain (China)/Yulong Mountain/
 玉龍 [たまりゅう] /(s) Tamaryū/
+玉龍雪山 [ぎょくりょうせつざん] /(p) Jade Dragon Snow Mountain (China)/Yulong Mountain/
 玉陵 [たまうどぅん] /(p) Tamaudun/
 玉力道 [たまりきどう] /(s) Tamarikidō/
 玉力道栄来 [たまりきどうひでき] /(h) Tamarikidou Hideki (1974.4.19-)/
@@ -268327,7 +268377,7 @@
 御母衣 [みぼろ] /(p) Miboro/
 御母衣ダム [みぼろダム] /(p) Miboro Dam/
 御母衣湖 [みぼろこ] /(u) Miboroko/
-御母衣地下発電所 [みぼろちかはつでんしょ] /(p) Miboro Undergound Power Station/
+御母衣地下発電所 [みぼろちかはつでんしょ] /(p) Miboro Underground Power Station/
 御菩薩池 [みぞろけ] /(s) Mizoroke/
 御菩薩池 [みぞろげ] /(u) Mizoroge/
 御菩薩木 [みぞろき] /(s) Mizoroki/
@@ -282258,7 +282308,6 @@
 更生園 [こうせいえん] /(p) Kōseien/
 更生橋 [こうせいばし] /(p) Kōseibashi/
 更生区 [こうせいく] /(p) Kōseiku/
-更生施設 [こうせいしせつ] /(p) Kōseishisetsu/
 更生川 [こうせいがわ] /(p) Kōseigawa/
 更生町 [こうせいちょう] /(p) Kōseichō/
 更盛 [こうせい] /(p) Kōsei/
@@ -283549,6 +283598,7 @@
 江本嘉伸 [えもとよしのぶ] /(h) Emoto Yoshinobu/
 江本寛治 [えもとかんじ] /(h) Emoto Kanji (1936.1-)/
 江本純子 [えもとじゅんこ] /(h) Emoto Junko/
+江本勝 [えもとまさる] /(h) Masaru Emoto (22.7.1943-17.10.2014)/
 江本忠雄 [えもとただお] /(h) Emoto Tadao/
 江本孟紀 [えもとたけのり] /(h) Emoto Takenori (1947.7-)/
 江摩 [えま] /(u) Ema/
@@ -298017,7 +298067,7 @@
 国際相撲連盟 [こくさいすもうれんめい] /(o) International Sumo Federation (highest body in amateur sumo)/
 国際総合水泳場 [こくさいそうごうすいえいじょう] /(p) Kokusaisougousuieijō/
 国際村 [こくさいむら] /(p) Kokusaimura/
-国際体育学会 [こくさいたいいくがっかい] /(o) Federation internationale deducation physique/
+国際体育学会 [こくさいたいいくがっかい] /(o) Fédération internationale d'éducation physique/
 国際体操連盟 [こくさいたいそうれんめい] /(o) International Gymnastics Federation/
 国際大学 [こくさいだいがく] /(o) Kokusai University/
 国際大学英語教授協会 [こくさいだいがくえいごきょうじゅきょうかい] /(o) International Association of University Professors of English/
@@ -298103,6 +298153,8 @@
 国際貿易憲章 [こくさいぼうえきけんしょう] /(o) Charter of International Trade Organization/
 国際麻薬研究会議 [こくさいまやくけんきゅうかいぎ] /(o) International Narcotics Research Conference/INRC/
 国際未来学会 [こくさいみらいがっかい] /(o) World Future Study Federation/
+国際民間航空デー [こくさいみんかんこうくうデー] /(ev) International Civil Aviation Day/
+国際民間航空機関 [こくさいみんかんこうくうきかん] /(o) International Civil Aviation Organization/ICAO/
 国際民主同盟 [こくさいみんしゅどうめい] /(o) International Democratic Union/
 国際無線通信諮問委員会 [こくさいむせんつうしんしもんいいんかい] /(o) Comite Consultatif International des Radiocommunications/CCIR/
 国際薬学連合 [こくさいやくがくれんごう] /(o) Federation Internationale Pharmaceutique/International Pharmaceutical Federation/
@@ -298507,7 +298559,7 @@
 国府 [こくぶ] /(p,s) Kokubu/
 国府 [こふ] /(s) Kofu/
 国府遺跡 [こういせき] /(p) Kō Ruins/
-国府駅 [こくふえき] /(p) Kokufu Station/
+国府駅 [こくふえき] /(st) Kokufu Station/
 国府関 [こうせき] /(p) Kōseki/
 国府宮 [こうのみや] /(p) Kōnomiya/
 国府宮駅 [こうのみやえき] /(st) Kōnomiya Station/
@@ -327888,6 +327940,7 @@
 山本直純 [やまもとなおずみ] /(h) Yamamoto Naozumi (1932.12-)/
 山本鎮彦 [やまもとしずひこ] /(h) Yamamoto Shizuhiko/
 山本通 [やまもとどおり] /(p) Yamamotodoori/
+山本亭 [やまもとてい] /(p) Yamamoto-tei (house)/
 山本貞 [やまもとてい] /(h) Yamamoto Tei/
 山本悌二郎 [やまもとていじろう] /(h) Yamamoto Teijirō (1870.2.10-1937.12.14)/
 山本哲三 [やまもとてつぞう] /(h) Yamamoto Tetsuzou/
@@ -341784,8 +341837,8 @@
 鹿島川 [かしまがわ] /(u) Kashimagawa/
 鹿島線 [かしません] /(u) Kashimasen/
 鹿島前 [かしままえ] /(p) Kashimamae/
-鹿島槍ケ岳 [かしまやりがだけ] /(u) Kashimayarigadake/
-鹿島槍ヶ岳 [かしまやりがだけ] /(u) Kashimayarigadake/
+鹿島槍ケ岳 [かしまやりがたけ] /(p) Kashimayarigatake/
+鹿島槍ヶ岳 [かしまやりがたけ] /(p) Kashimayarigatake/
 鹿島村 [かしまむら] /(p) Kashimamura/
 鹿島代々木 [かしまよよぎ] /(p) Kashimayoyogi/
 鹿島代々木町 [かしまよよぎちょう] /(p) Kashimayoyogichō/
@@ -360228,7 +360281,7 @@
 住吉 [すみよし] /(p,s) Sumiyoshi/
 住吉ちほ [すみよしちほ] /(h) Sumiyoshi Chiho (1979.6.24-)/
 住吉トンネル [すみよしトンネル] /(p) Sumiyoshi Tunnel/
-住吉駅 [すみよしえき] /(p) Sumiyoshi Station/
+住吉駅 [すみよしえき] /(st) Sumiyoshi Station/
 住吉屋 [すみよしや] /(s) Sumiyoshiya/
 住吉下 [すみよしした] /(p) Sumiyoshishita/
 住吉会 [すみよしかい] /(o) Sumiyoshi-kai (yakuza syndicate)/
@@ -410874,7 +410927,7 @@
 新高山城跡 [しんたかやまじょうせき] /(p) Shintakayama Castle Ruins/
 新高須トンネル [しんたかすトンネル] /(p) Shintakasu Tunnel/
 新高瀬川 [しんたかせがわ] /(p) Shintakasegawa/
-新高瀬川地下発電所 [しんたかせがわちかはつでんしょ] /(p) Shintakasegawa Undergound Power Station/
+新高瀬川地下発電所 [しんたかせがわちかはつでんしょ] /(p) Shintakasegawa Underground Power Station/
 新高石 [しんたかいし] /(p) Shintakaishi/
 新高倉 [しんたかくら] /(p) Shintakakura/
 新高町 [にいたかちょう] /(p) Niitakachō/
@@ -413327,7 +413380,7 @@
 新豊橋 [しんとよはし] /(p) Shintoyohashi/
 新豊橋駅 [しんとよはしえき] /(st) Shintoyohashi Station/
 新豊根ダム [しんとよねダム] /(p) Shintoyone Dam/
-新豊根地下発電所 [しんとよねちかはつでんしょ] /(p) Shintoyone Undergound Power Station/
+新豊根地下発電所 [しんとよねちかはつでんしょ] /(p) Shintoyone Underground Power Station/
 新豊洲駅 [しんとよすえき] /(st) Shintoyosu Station/
 新豊町 [しんゆたかまち] /(p) Shinyutakamachi/
 新豊津 [しんとよつ] /(p) Shintoyotsu/
@@ -416988,6 +417041,8 @@
 真嘉比 [まかび] /(p) Makabi/
 真夏 [まな] /(f) Mana/
 真夏 [まなつ] /(f,s) Manatsu/
+真夏の夜の淫夢 [まなつのよのいんむ] /(wk) Manatsu no Yo no Inmu (adult film)/A Midsummer Night's Lewd Dream/
+真夏の夜の淫夢 [まなつのよるのいんむ] /(wk) Manatsu no Yo no Inmu (adult film)/A Midsummer Night's Lewd Dream/
 真夏栄 [まなえ] /(f) Manae/
 真夏花 [まなか] /(f) Manaka/
 真夏海 [まなみ] /(f) Manami/
@@ -437582,7 +437637,7 @@
 政治 [まさはる] /(g) Masaharu/
 政治 [まさみち] /(g) Masamichi/
 政治思想学会 [せいじしそうがっかい] /(o) Japanese Conference for the Study of Political Thought/JCSPT/
-政治大学図書館 [せいじだいがくとしょかん] /(o) ChengChi Universirty Libraries/
+政治大学図書館 [せいじだいがくとしょかん] /(o) ChengChi University Libraries/
 政治郎 [せいじろう] /(m) Seijirō/
 政治郎 [まさじろう] /(m) Masajirō/
 政鹿 [まさしか] /(s) Masashika/
@@ -459700,7 +459755,7 @@
 石油記念館 [せきゆきねんかん] /(p) Sekiyu Memorial Hall/
 石油技術協会 [せきゆぎじゅつきょうかい] /(o) Japanese Association for Petroleum Technology/JAPT/
 石油共同備蓄場 [せきゆきょうどうびちくじょう] /(p) Sekiyukyōdoubichikujō/
-石油公団 [せきゆこうだ] /(c) Japan National Oil Corporation/
+石油公団 [せきゆこうだん] /(c) Japan National Oil Corporation/
 石油鉱業連盟 [せきゆこうぎょうれんめい] /(o) Japan Petroleum Development Association/
 石油鉱山 [せきゆこうざん] /(p) Sekiyukouzan/
 石油沢 [せきゆさわ] /(p) Sekiyusawa/
@@ -469196,7 +469251,6 @@
 川端駅 [かわばたえき] /(st) Kawabata Station/
 川端下 [かわはけ] /(s) Kawahake/
 川端茅舎 [かわばたぼうしゃ] /(h) Kawabata Bousha/
-川端茅舎 [かわばたぼぷしゃ] /(h) Kawabata Bousha/
 川端義明 [かわばたよしあき] /(h) Kawabata Yoshiaki (1951.10.7-)/
 川端橋 [かわばたばし] /(p) Kawabatabashi/
 川端玉章 [かわばたぎょくしょう] /(h) Kawabata Gyokushou/
@@ -492313,7 +492367,7 @@
 台湾原子力公社 [たいわんげんしりょくこうしゃ] /(o) Taiwan Power Company/
 台湾国民党 [たいわんこくみんとう] /(o) Taiwan Nationalist Party (dissolved 2020)/
 台湾手話 [たいわんしゅわ] /(u) Taiwan Sign Language/TSL/
-台湾省 [たいわんしょう] /(p) Taiwan Province/
+台湾省 [たいわんしょう] /(p) Taiwan Province (nominal ROC province, claimed PRC province)/
 台湾証券取引所 [たいわんしょうけんとりひきじょ] /(o) Taiwan Stock Exchange/TWSE/
 台湾積体電路製造 [たいわんせきたいでんろせいぞう] /(c) Taiwan Semiconductor Manufacturing Company/TSMC/
 台湾繊維連盟 [たいわんせんいれんめい] /(o) Taiwan Textile Federation/TTF/
@@ -492405,6 +492459,7 @@
 大カン [だいカン] /(p) Daikan/
 大ガイシコ [おおガイシコ] /(p) Oogaishiko/
 大キイ沢 [おおキイさわ] /(p) Ookiisawa/
+大キレット [だいきれっと] /(p) Daikiretto (V-shaped ridge in the Hida Mountains)/
 大ギラ [おおギラ] /(p) Oogira/
 大クツ沢 [おおクツさわ] /(p) Ookutsusawa/
 大クビト沢 [おおクビトさわ] /(p) Ookubitosawa/
@@ -498326,7 +498381,7 @@
 大切 [おおきり] /(p) Ookiri/
 大切 [おおぎり] /(p,s) Oogiri/
 大切橋 [だいきりばし] /(p) Daikiribashi/
-大切戸 [だいきれっと] /(p) Daikiretto/
+大切戸 [だいきれっと] /(p) Daikiretto (V-shaped ridge in the Hida Mountains)/
 大切沢 [おおきりさわ] /(p) Ookirisawa/
 大切谷 [おおぎりだに] /(p) Oogiridani/
 大切峠 [おおきりとうげ] /(u) Ookiritōge/
@@ -503643,6 +503698,7 @@
 大梨 [おおなし] /(p) Oonashi/
 大理 [おおり] /(s) Oori/
 大理 [たいり] /(f) Tairi/
+大理 [だいり] /(p) Dali (China)/
 大理石海岸 [だいりせきかいがん] /(p) Dairisekikaigan/
 大理石村 [だいりせきむら] /(p) Dairisekimura/
 大理石沢 [だいりせきざわ] /(p) Dairisekizawa/
@@ -513456,6 +513512,7 @@
 地下鉄東西線 [ちかてつとうざいせん] /(p) Chikatetsutouzaisen/
 地下鉄東豊線 [ちかてつひがしとよせん] /(p) Chikatetsuhigashitoyosen/
 地下鉄南北線 [ちかてつなんぼくせん] /(p) Chikatetsunanbokusen/
+地下鉄博物館 [ちかてつはくぶつかん] /(p) Tokyo Metro Museum/
 地家 [じけ] /(p) Jike/
 地家 [じげ] /(s) Jige/
 地家室 [じかむろ] /(p) Jikamuro/
@@ -516216,7 +516273,7 @@
 池北線 [ちほくせん] /(u) Chihokusen/
 池本 [いけもと] /(p,s) Ikemoto/
 池本卯典 [いけもとしげのり] /(h) Ikemoto Shigenori/
-池本元光 [いけもともとみつ] /(h) Ikemotomoto Mitsu (1947.7-)/
+池本元光 [いけもともとみつ] /(h) Ikemoto Motomitsu (1947.7-)/
 池本純子 [いけもとすみこ] /(h) Ikemoto Sumiko/
 池本美香 [いけもとみか] /(h) Ikemoto Mika/
 池俣 [いけまた] /(s) Ikemata/
@@ -527155,6 +527212,7 @@
 鋳山 [いかけやま] /(s) Ikakeyama/
 鋳山 [いやま] /(s) Iyama/
 鋳師原 [いもじばら] /(p) Imojibara/
+鋳車 [いぐるま] /(s,fic) Iguruma/
 鋳場崎 [いばさき] /(s) Ibasaki/
 鋳銭司 [すぜんじ] /(p) Suzenji/
 鋳銭場 [いせんば] /(p) Isenba/
@@ -539091,7 +539149,7 @@
 椿草里 [つばきぞうり] /(p) Tsubakizouri/
 椿村 [つばきむら] /(s) Tsubakimura/
 椿台 [つばきだい] /(p) Tsubakidai/
-椿大神社 [つばきだいじんじゃ] /(p) Tsubakidai Shrine/
+椿大神社 [つばきおおかみやしろ] /(p) Tsubaki Grand Shrine/
 椿沢 [つばきさわ] /(s) Tsubakisawa/
 椿沢町 [つばきざわまち] /(p) Tsubakizawamachi/
 椿谷 [つばきたに] /(s) Tsubakitani/
@@ -542761,6 +542819,7 @@
 滴草 [しずくぐさ] /(s) Shizukugusa/
 滴草 [しずくさ] /(s) Shizukusa/
 滴草由実 [しずくさゆみ] /(h) Shizukusa Yumi (1984.7.9-)/
+滴滴 [ディディ] /(c) DiDi (ride hailing service)/
 滴宝 [てきほう] /(g) Tekihou/
 滴萃 [てきすい] /(g) Tekisui/
 的 [いくは] /(f) Ikuha/
@@ -545703,7 +545762,6 @@
 天福寺 [てんぷくじ] /(p) Tenpukuji/
 天福寺原 [でんぷくじばら] /(p) Denpukujibara/
 天文 [てんもん] /(p) Tenmon/
-天文科学館 [てんもんかがくかん] /(p) Tenmonkagakukan/
 天文学研究所 [てんもんがくけんきゅうじょ] /(o) Institute of Astronomy/IoA/
 天文館 [てんもんかん] /(p) Tenmonkan/
 天文館通 [てんもんかんどうり] /(p) Tenmonkandouri/
@@ -556784,6 +556842,7 @@
 東エルサレム [ひがしエルサレム] /(p) Higashierusaremu/
 東オサワ [ひがしオサワ] /(u) Higashiosawa/
 東オサワ信号場 [ひがしオサワしんごうじょう] /(p) Higashiosawashingoujō/
+東オングル島 [ひがしオングルとう] /(p) East Ongul Island (Antarctica)/
 東クルディスタン [ひがしクルディスタン] /(p) Iranian Kurdistan/East Kurdistan/Rojhelat/
 東ケ丘 [あずまがおか] /(p) Azumagaoka/
 東ケ丘 [ひがしがおか] /(p) Higashigaoka/
@@ -563825,6 +563884,7 @@
 淘江 [ゆりえ] /(s) Yurie/
 淘江 [ゆるえ] /(s) Yurue/
 淘子 [とうこ] /(f) Touko/
+淘宝 [タオバオ] /(serv) Taobao (Chinese online shopping platform)/
 淘宝網 [タオバオワン] /(serv) Taobao (Chinese online shopping platform)/
 湯 [たん] /(s) Tan/
 湯 [とう] /(s) Tou/
@@ -579216,7 +579276,6 @@
 南十四条西 [みなみじゅうよんじょうにし] /(p) Minamijuuyonjōnishi/
 南十字 [なとな] /(f) Natona/
 南十字 [みなみじゅうじ] /(f) Minamijuuji/
-南十字星 [みなみじゅうじせい] /(u) Minamijuujisei/
 南十七条西 [みなみじゅうしちじょうにし] /(p) Minamijuushichijōnishi/
 南十七条西 [みなみじゅうななじょうにし] /(p) Minamijuunanajōnishi/
 南十条 [みなみじゅうじょう] /(p) Minamijuujō/
@@ -603092,7 +603151,6 @@
 八百富神社社叢 [やおとみじんじゃしゃそう] /(p) Yaotomijinjashasou/
 八百富町 [やおとみちょう] /(p) Yaotomichō/
 八百平 [はっぴゃくだいら] /(p) Happyakudaira/
-八百万の神 [やおよろずかみ] /(h) Yaoyorozu no Kami/
 八百稔 [やおとし] /(g) Yaotoshi/
 八百木 [やおき] /(s) Yaoki/
 八百野 [やおの] /(s) Yaono/
@@ -608576,7 +608634,7 @@
 比刀美 [ひとみ] /(f) Hitomi/
 比島 [ひしま] /(p,s) Hishima/
 比島 [ひじま] /(p) Hijima/
-比島 [ひとう] /(p) Phillipines/
+比島 [ひとう] /(p) Philippines/
 比島駅 [ひしまえき] /(st) Hishima Station/
 比島町 [ひじまちょう] /(p) Hijimachō/
 比奈 [ひな] /(p,s,f) Hina/
@@ -608855,6 +608913,7 @@
 秘田 [ひだ] /(s) Hida/
 秘都 [ひと] /(f) Hito/
 秘府略 [ひふりゃく] /(wk) Hifuryaku (Japanese proto-encyclopedia)/
+秘密軍事組織 [ひみつぐんじそしき] /(o) Organisation armée secrète/OAS/
 秘密尾 [ひみつお] /(p) Himitsuo/
 秘来子 [ぴくるす] /(f) Pikurusu/
 秘露 [ぺるぜ] /(p) Peruze/
@@ -626196,6 +626255,8 @@
 武彰 [たけあき] /(u) Takeaki/
 武捷 [たけかつ] /(g) Takekatsu/
 武昌 [たけまさ] /(g) Takemasa/
+武昌起義 [ぶしょうきぎ] /(ev) Wuchang Uprising (1911)/
+武昌蜂起 [ぶしょうほうき] /(ev) Wuchang Uprising (1911)/
 武昭 [たかあき] /(u) Takaaki/
 武昭 [たけあき] /(s,g) Takeaki/
 武松 [たけまつ] /(s) Takematsu/
@@ -630213,7 +630274,7 @@
 福田工業団地 [ふくでこうぎょうだんち] /(p) Fukude Industrial Park/
 福田幸広 [ふくだゆきひろ] /(h) Fukuda Yukihiro/
 福田幸弘 [ふくだゆきひろ] /(h) Fukuda Yukihiro (1924.12.3-1988.12.23)/
-福田康夫 [ふくだやすお] /(h) Yasuo Fukuda (1936.7.16-; prime minister of Japan 2007-2008)/
+福田康夫 [ふくだやすお] /(h) Yasuo Fukuda (1936.7.16-2026.10.22; prime minister of Japan 2007-2008)/
 福田恒存 [ふくだつねあり] /(h) Fukuda Tsuneari/
 福田浩子 [ふくだひろこ] /(h) Fukuda Hiroko (1975.3.14-)/
 福田甲子雄 [ふくだきねお] /(h) Fukuda Kineo/
@@ -631123,6 +631184,10 @@
 仏僧 [ぶっそう] /(p) Bussou/
 仏像 [ぶつぞう] /(p) Butsuzou/
 仏蔵院 [ぶつぞういん] /(p) Butsuzouin/
+仏陀伽耶 [ぶっだがや] /(p) Bodh Gaya (India)/Buddh Gaya/Bodhgaya/
+仏陀伽耶 [ブッダガヤ] /(p) Bodh Gaya (India)/Buddh Gaya/Bodhgaya/
+仏陀伽耶 [ブッダガヤー] /(p) Bodh Gaya (India)/Buddh Gaya/Bodhgaya/
+仏陀伽耶 [ボードガヤ] /(p) Bodh Gaya (India)/Buddh Gaya/Bodhgaya/
 仏大寺 [ぶつたいじ] /(p) Butsutaiji/
 仏沢 [ほとけざわ] /(p) Hotokezawa/
 仏沢川 [ほとけざわがわ] /(p) Hotokezawagawa/
@@ -648168,7 +648233,7 @@
 北の里 [きたのさと] /(p) Kitanosato/
 北の路 [きたのじ] /(p) Kitanoji/
 北ほうりょう [きたほうりょう] /(p) Kitahōryō/
-北ア [きたあ] /(u) Kitaa/
+北ア [きたア] /(p) Northern Alps (Japan) (abbr)/Hida Mountains/
 北アイルランド [きたアイルランド] /(p) Kitaairurando/
 北アイルランド警察庁 [きたアイルランドけいさつちょう] /(o) Police Service of Northern Ireland/PSNI/Royal Ulster Constabulary/
 北アルプス [きたアルプス] /(p) Northern Alps (Japan)/Hida Mountains/
@@ -651859,7 +651924,7 @@
 北方部 [きたほうべ] /(p) Kitahoube/
 北方文化博物館 [きたかたぶんかはくぶつかん] /(p) Kitakata Cultural Museum/
 北方民族資料館 [ほっぽうみんぞくしりょうかん] /(p) Hoppouminzokushiryōkan/
-北方領土 [ほっぽうりょうど] /(p) Southern Kuril Islands (administered by Russia, claimed by Japan)/Northern Territories/
+北方領土 [ほっぽうりょうど] /(p) Northern Territories (administered by Russia, claimed by Japan)/Southern Kuril Islands/
 北方領土の日 [ほっぽうりょうどのひ] /(ev) Northern Territories Day (February 7)/
 北方領土問題対策協会 [ほっぽうりょうどもんだいたいさくきょうかい] /(o) Northern Territories Issue Association/
 北豊中 [きたとよなか] /(p) Kitatoyonaka/
@@ -659119,7 +659184,7 @@
 俣野川 [またのがわ] /(p) Matanogawa/
 俣野川ダム [またのがわダム] /(p) Matanogawa Dam/
 俣野川橋 [またのがわばし] /(p) Matanogawabashi/
-俣野川地下発電所 [またのがわちかはつでんしょ] /(p) Matanogawa Undergound Power Station/
+俣野川地下発電所 [またのがわちかはつでんしょ] /(p) Matanogawa Underground Power Station/
 俣野町 [またのちょう] /(p) Matanochō/
 俣野敏子 [またのとしこ] /(h) Matano Toshiko/
 俣落 [またおち] /(p) Mataochi/
@@ -660658,6 +660723,7 @@
 万世佳 [まよか] /(f) Mayoka/
 万世吉 [まよきち] /(g) Mayokichi/
 万世橋 [まんせいばし] /(p) Manseibashi/
+万世橋駅 [まんせいばしえき] /(st) Manseibashi Station/
 万世実 [まよみ] /(f) Mayomi/
 万世町 [ばんせいちょう] /(p) Banseichō/
 万世町 [まんせいちょう] /(p) Manseichō/
@@ -668784,6 +668850,8 @@
 明達 [あきみち] /(u) Akimichi/
 明達 [はるたつ] /(u) Harutatsu/
 明達 [みょうたつ] /(g) Myōtatsu/
+明辰 [あきたつ] /(m) Akitatsu/
+明辰 [あきのぶ] /(m) Akinobu/
 明辰川 [めいしんがわ] /(p) Meishingawa/
 明谷 [あかたに] /(s) Akatani/
 明谷 [あかだに] /(s) Akadani/
@@ -677309,7 +677377,7 @@
 野村 [のむら] /(p,s) Nomura/
 野村るり子 [のむらるりこ] /(h) Nomura Ruriko/
 野村ダム [のむらダム] /(p) Nomura Dam/
-野村ホールディングス [のむらホールディングス] /(c) Nomura Holdings (Japanese securites firm)/
+野村ホールディングス [のむらホールディングス] /(c) Nomura Holdings (Japanese securities firm)/
 野村一成 [のむらいっせい] /(h) Nomura Issei/
 野村一里塚 [のむらいちりづか] /(p) Nomuraichirizuka/
 野村悦夫 [のむらえつお] /(h) Nomura Etsuo (1935-)/
@@ -696368,7 +696436,8 @@
 楊子町 [ようずちょう] /(p) Yōzuchō/
 楊枝 [ようじ] /(p,s) Yōji/
 楊枝川 [ようじがわ] /(p) Yōjigawa/
-楊紫瓊 [みしゅるきんぐ] /(u) Mishurukingu/
+楊紫瓊 [ミシェル・ヨー] /(h) Michelle Yeoh (1962.8.6 - ; Malaysian actress)/
+楊紫瓊 [ミシェルヨー] /(h) Michelle Yeoh (1962.8.6 - ; Malaysian actress)/
 楊朱 [ようしゅ] /(h) Yang Zhu (Chinese philosopher; ca. 395-335 BCE)/
 楊州 [ようしゅう] /(p) Yangju (South Korea)/
 楊州 [ヤンジュ] /(p) Yangju (South Korea)/
@@ -696977,7 +697046,7 @@
 羊帝 [ようてい] /(p) Yōtei/
 羊蹄 [ようてい] /(p) Yōtei/
 羊蹄丸 [ようていまる] /(p) Yōteimaru/
-羊蹄山 [ようていざん] /(u) Yōteizan/
+羊蹄山 [ようていざん] /(p) Mount Yōtei/
 羊蹄山自然公園 [ようていざんしぜんこうえん] /(p) Yōteizanshizen Park/
 羊田 [ひつじだ] /(s) Hitsujida/
 羊奈 [よな] /(f) Yona/
@@ -724191,6 +724260,7 @@
 惑涯岬 [わくがいみさき] /(p) Wakugaimisaki/
 惑実 [わくみ] /(f) Wakumi/
 惑星 [わくせい] /(h) Wakusei/
+惑星大戦争 [わくせいだいせんそう] /(wk) The War in Space (1977 film)/
 惑星連邦 [わくせいれんぽう] /(o) United Federation of Planets (Star Trek)/
 惑美 [わくみ] /(f) Wakumi/
 枠 [はすお] /(u) Hasuo/
@@ -730318,7 +730388,6 @@
 拂田 [はらいだ] /(p) Haraida/
 拇指嶽 [ぼしだけ] /(p) Boshidake/
 拇速 [ぼそく] /(s) Bosoku/
-拉 [らーん] /(f) Ra-n/
 拉薩 [ラサ] /(p) Lhasa (China)/
 拉生 [くいおい] /(s) Kuioi/
 拉葡日対訳辞書 [ラポにちたいやくじしょ] /(wk) Dictionarium Latino Lusitanicum ac Iaponicum (1595 Latin-Portuguese-Japanese dictionary)/
